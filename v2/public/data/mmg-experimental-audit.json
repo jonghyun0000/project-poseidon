@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "poseidon-mmg-experimental-audit/1",
+  "reviewedDate": "2026-10-15",
+  "source": {
+    "id": "marin-quadvlieg-brouwer-2011",
+    "title": "KVLCC2 Benchmark Data Including Uncertainty Analysis To Support Manoeuvring Predictions",
+    "authors": [
+      "Frans H.H.A. Quadvlieg",
+      "Joris Brouwer"
+    ],
+    "year": 2011,
+    "url": "https://hdl.handle.net/2117/333239",
+    "institutionUrl": "https://www.marin.nl/en/publications/kvlcc2-benchmark-data-including-uncertainty-analysis-to-support-manoeuvring-predictions",
+    "downloadUrl": "https://upcommons.upc.edu/bitstreams/379e80ab-7bfc-4404-8f4c-7b1bbbac6d12/download",
+    "sha256": "43e3c7892db8a81ea613d0fc2037851bc4f6f3a47b12624b6884c7bda4f8ef3e",
+    "bytes": 574642,
+    "pages": 14,
+    "licence": "Open access at UPC repository, all rights reserved. Facts and source links only; original PDF is not redistributed.",
+    "locators": {
+      "conditions": "PDF 1–4 / printed 325–328, sections 2.1–2.5 and Table 1",
+      "uncertainty": "PDF 8 and 11–12 / printed 332,335–336, sections 4.3 and 4.5",
+      "zigzag": "PDF 14 / printed 338, Table 3; whole rotated table visually reviewed"
+    }
+  },
+  "conditions": {
+    "scaleRatio": 45.714,
+    "fullScaleDraftM": 20.8,
+    "fullScaleGmM": 5.7,
+    "fullScaleApproachSpeedKn": 15.5,
+    "modelSpeedRunMps": 1.18,
+    "fullScaleRudderRateDegS": 2.3,
+    "modelPropellerRpm": 620,
+    "rpmPolicy": "constant, set during speed run at loaded draught",
+    "rudderTotalAreaFullScaleM2": 136.7,
+    "rudderAreaMeaning": "total lateral area including horn; not interchangeable with movable area 112.5m2 used by 2015 MMG",
+    "basinM": [
+      170,
+      40,
+      5
+    ],
+    "rawTimeSeriesAvailable": false,
+    "exact2015TrialIdentityConfirmed": false,
+    "exactResistanceCurve": null,
+    "measuredPropellerPositionOverL": null
+  },
+  "directionMapping": {
+    "method": "Table 3 SB/PS header and yaw-check angle sign; source rudder sign is opposite to current MMG command.",
+    "status": "provisional-source-column-comparison",
+    "confirmedCoordinateRegistration": false
+  },
+  "zigzags": [
+    {
+      "initialRudderDeg": 10,
+      "sourceColumn": "SB 10/10",
+      "sourceRudderDeg": -10,
+      "sourceYawCheckDeg": 10,
+      "sourceTable3N": 4,
+      "meanOsaDeg": [
+        7.5,
+        20.6
+      ],
+      "u95Deg": [
+        1.4,
+        1.3
+      ]
+    },
+    {
+      "initialRudderDeg": -10,
+      "sourceColumn": "PS 10/10",
+      "sourceRudderDeg": 10,
+      "sourceYawCheckDeg": -10,
+      "sourceTable3N": 1,
+      "meanOsaDeg": [
+        9.3,
+        14.7
+      ],
+      "u95Deg": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "initialRudderDeg": 20,
+      "sourceColumn": "SB 20/20",
+      "sourceRudderDeg": -20,
+      "sourceYawCheckDeg": 20,
+      "sourceTable3N": 1,
+      "meanOsaDeg": [
+        13.3,
+        14.5
+      ],
+      "u95Deg": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "initialRudderDeg": -20,
+      "sourceColumn": "PS 20/20",
+      "sourceRudderDeg": 20,
+      "sourceYawCheckDeg": -20,
+      "sourceTable3N": 1,
+      "meanOsaDeg": [
+        14.7,
+        12.9
+      ],
+      "u95Deg": [
+        1.6,
+        1.6
+      ]
+    }
+  ],
+  "uncertainty": {
+    "definition": "Published U95 half-widths from Table 3; Student distribution noted for low degrees of freedom. Not 1-sigma or a model probability.",
+    "recomputed": false,
+    "combinedValidationUncertainty": null
+  },
+  "sourceConflicts": [
+    "Table 3 places N=4 under SB 10/10, while section 4.3 says repeated PS 10/10 (and Table 1 reports negative rudder four times). Raw table N is retained; side/replicate correspondence is unresolved.",
+    "Section 4.5 worked example yields 0.51 degree; Table 3 published first/second U95 values are retained independently and are not replaced by the example.",
+    "Repository PDF page 1 text extraction includes invisible preceding-paper text; rendered page confirms this article's title and authors. Unrelated text is excluded."
+  ],
+  "notEstablished": [
+    "same raw trials as 2015 Table 5",
+    "exact coordinate registration",
+    "matching rpm/steering conditions",
+    "complete numerical/input/model validation uncertainty",
+    "L7 resistance-speed curve and measured propeller location",
+    "independent full-scale performance"
+  ],
+  "capabilities": {
+    "physicalValidationAccepted": false,
+    "realVesselValidated": false,
+    "automaticCoefficientReplacement": false
+  }
+}

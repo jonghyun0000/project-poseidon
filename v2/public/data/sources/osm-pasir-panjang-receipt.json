@@ -1,0 +1,14 @@
+{
+  "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=103.753,1.273,103.774,1.289",
+  "bbox": [
+    103.753,
+    1.273,
+    103.774,
+    1.289
+  ],
+  "retrievedAt": "2026-10-14T06:16:41.402Z",
+  "rawSha256": "5414613750e38950e261faffd262b9df6cc0dfbcceb33ee2cb8f91d4ef60954e",
+  "bytes": 853535,
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors"
+}

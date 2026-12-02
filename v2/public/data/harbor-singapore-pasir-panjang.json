@@ -1,0 +1,2478 @@
+{
+  "schema_version": "port-data-pack-1",
+  "pack_id": "poseidon-pasir-panjang-5414613750e3",
+  "port_id": "unlocode:SGSIN",
+  "port_name": "Singapore · Pasir Panjang 일부",
+  "country_code": "SG",
+  "crs": "EPSG:4326",
+  "updated_at": "2026-10-14T06:16:41.402Z",
+  "coverage": {
+    "bbox": [
+      103.753,
+      1.273,
+      103.774,
+      1.289
+    ],
+    "definition": "MPA 항만정보의 Pasir Panjang 대표 위치와 PSA 터미널 안내를 참고한 OSM 연구 추출 구역. 공식 항계 아님.",
+    "entire_port": false,
+    "name": "Pasir Panjang 컨테이너 터미널 일부와 주변 형상",
+    "scope": "terminal_reference_sector",
+    "status": "facilities_partial"
+  },
+  "capabilities": {
+    "facilities": true,
+    "reference_point": true,
+    "approach_reviewed": false,
+    "chart": false,
+    "depth": false
+  },
+  "sources": [
+    {
+      "id": "osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=103.753,1.273,103.774,1.289",
+      "sha256": "5414613750e38950e261faffd262b9df6cc0dfbcceb33ee2cb8f91d4ef60954e",
+      "retrieved_at": "2026-10-14T06:16:41.402Z",
+      "license": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "raw_file": "sources/osm-pasir-panjang.json"
+    },
+    {
+      "id": "official-location-reference",
+      "url": "https://file.go.gov.sg/spi2025may1.pdf",
+      "license": "Reference only; original PDF not redistributed",
+      "reference_point": {
+        "lat": 1.2866666666666666,
+        "lon": 103.76833333333333,
+        "datum": "WGS84",
+        "role": "terminal representative location, not berth or navigation waypoint"
+      },
+      "page": 89
+    },
+    {
+      "id": "official-terminal-guide",
+      "url": "https://www.singaporepsa.com/resources/port-users/terminal-bus-guide/",
+      "license": "Reference only; original map not redistributed"
+    }
+  ],
+  "official_review": {
+    "method": "Qualitative official location/map comparison; no surveyed XY/berth match",
+    "source_url": "https://file.go.gov.sg/spi2025may1.pdf"
+  },
+  "missing": [
+    "전체 항만·Tuas·다른 터미널은 수록 범위 밖.",
+    "미수록은 육지·시설 없음이 아님.",
+    "공식 해도·수심·조위·접근수로·선석 match 미검증.",
+    "OSM 기재 높이는 측량고도/공식 도면이 아님. 높이 미확보는 null 평면."
+  ],
+  "facilities": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "id": "osm:way:325897191",
+        "properties": {
+          "kind": "industrial",
+          "name": "Pasir Panjang Terminal",
+          "osm_id": 325897191,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897191",
+          "sourceTags": {
+            "industrial": "port",
+            "landuse": "industrial",
+            "name": "Pasir Panjang Terminal",
+            "name:ms": "Terminal Pasir Panjang",
+            "name:zh": "巴西班让码头",
+            "ref:LOCODE": "SGSIN",
+            "surface": "concrete"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2024-10-31T14:17:18Z",
+            "osmVersion": 13,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7635546,
+                1.2926592
+              ],
+              [
+                103.7623529,
+                1.2906887
+              ],
+              [
+                103.7622268,
+                1.2906372
+              ],
+              [
+                103.7621342,
+                1.2906424
+              ],
+              [
+                103.7614434,
+                1.2910441
+              ],
+              [
+                103.7610125,
+                1.2903852
+              ],
+              [
+                103.770661,
+                1.2846483
+              ],
+              [
+                103.7722997,
+                1.2836751
+              ],
+              [
+                103.7690958,
+                1.2783512
+              ],
+              [
+                103.7667316,
+                1.2796597
+              ],
+              [
+                103.7564385,
+                1.2858114
+              ],
+              [
+                103.7529838,
+                1.2852976
+              ],
+              [
+                103.750146,
+                1.280484
+              ],
+              [
+                103.770638,
+                1.2682079
+              ],
+              [
+                103.7768424,
+                1.2786755
+              ],
+              [
+                103.7865584,
+                1.2727904
+              ],
+              [
+                103.7810583,
+                1.2803955
+              ],
+              [
+                103.7813491,
+                1.2809787
+              ],
+              [
+                103.7806292,
+                1.281698
+              ],
+              [
+                103.7775869,
+                1.2835458
+              ],
+              [
+                103.774276,
+                1.2855568
+              ],
+              [
+                103.7740984,
+                1.2857549
+              ],
+              [
+                103.7740264,
+                1.2858527
+              ],
+              [
+                103.7739106,
+                1.2861382
+              ],
+              [
+                103.7737459,
+                1.2864058
+              ],
+              [
+                103.7735195,
+                1.286627
+              ],
+              [
+                103.7732647,
+                1.2867942
+              ],
+              [
+                103.7635546,
+                1.2926592
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:325897195",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 325897195,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897195",
+          "sourceTags": {
+            "building": "yes",
+            "source": "Bing"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2017-11-29T00:04:40Z",
+            "osmVersion": 2,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7619933,
+                1.2790941
+              ],
+              [
+                103.7615857,
+                1.2793402
+              ],
+              [
+                103.7617031,
+                1.2795346
+              ],
+              [
+                103.7635018,
+                1.2784486
+              ],
+              [
+                103.7634077,
+                1.2782928
+              ],
+              [
+                103.7632721,
+                1.2783747
+              ],
+              [
+                103.7632491,
+                1.2783366
+              ],
+              [
+                103.7622456,
+                1.2789425
+              ],
+              [
+                103.7620264,
+                1.2785796
+              ],
+              [
+                103.7617809,
+                1.2787278
+              ],
+              [
+                103.7617908,
+                1.2787441
+              ],
+              [
+                103.7615404,
+                1.2788953
+              ],
+              [
+                103.7616617,
+                1.2790961
+              ],
+              [
+                103.7617497,
+                1.2790429
+              ],
+              [
+                103.761813,
+                1.2790048
+              ],
+              [
+                103.761848,
+                1.2790627
+              ],
+              [
+                103.7619406,
+                1.2790068
+              ],
+              [
+                103.7619933,
+                1.2790941
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:325897212",
+        "properties": {
+          "kind": "building",
+          "name": "Pasir Panjang Terminal Building 1",
+          "osm_id": 325897212,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897212",
+          "sourceTags": {
+            "building": "yes",
+            "name": "Pasir Panjang Terminal Building 1",
+            "source": "Bing"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2019-10-20T07:45:13Z",
+            "osmVersion": 3,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7734412,
+                1.2832659
+              ],
+              [
+                103.7734199,
+                1.2832306
+              ],
+              [
+                103.7735907,
+                1.2831275
+              ],
+              [
+                103.7735417,
+                1.2830464
+              ],
+              [
+                103.7733728,
+                1.2831483
+              ],
+              [
+                103.7733688,
+                1.2831418
+              ],
+              [
+                103.7731476,
+                1.2832752
+              ],
+              [
+                103.7731953,
+                1.2833542
+              ],
+              [
+                103.773194,
+                1.283355
+              ],
+              [
+                103.7732558,
+                1.2834573
+              ],
+              [
+                103.7734687,
+                1.2833288
+              ],
+              [
+                103.7734908,
+                1.2833654
+              ],
+              [
+                103.7733231,
+                1.2834666
+              ],
+              [
+                103.7733883,
+                1.2835745
+              ],
+              [
+                103.7742779,
+                1.2830377
+              ],
+              [
+                103.7743732,
+                1.2831957
+              ],
+              [
+                103.7735484,
+                1.2836935
+              ],
+              [
+                103.7735678,
+                1.2837257
+              ],
+              [
+                103.7735247,
+                1.2837517
+              ],
+              [
+                103.773601,
+                1.2838779
+              ],
+              [
+                103.7736535,
+                1.2838462
+              ],
+              [
+                103.773765,
+                1.2840308
+              ],
+              [
+                103.7746796,
+                1.2834789
+              ],
+              [
+                103.7745756,
+                1.2833068
+              ],
+              [
+                103.7746117,
+                1.283285
+              ],
+              [
+                103.7742907,
+                1.2827533
+              ],
+              [
+                103.7734412,
+                1.2832659
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:325897222",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 325897222,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897222",
+          "sourceTags": {
+            "building": "yes",
+            "source": "Bing"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2015-02-01T13:58:40Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7598779,
+                1.2798223
+              ],
+              [
+                103.7599309,
+                1.2799109
+              ],
+              [
+                103.7605935,
+                1.2795147
+              ],
+              [
+                103.7605405,
+                1.2794261
+              ],
+              [
+                103.7598779,
+                1.2798223
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:325897225",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 325897225,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897225",
+          "sourceTags": {
+            "building": "yes",
+            "source": "Bing"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2015-02-01T13:58:41Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7608686,
+                1.2793631
+              ],
+              [
+                103.7610577,
+                1.2792486
+              ],
+              [
+                103.7610222,
+                1.2791899
+              ],
+              [
+                103.760833,
+                1.2793044
+              ],
+              [
+                103.7608686,
+                1.2793631
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:325897228",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 325897228,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897228",
+          "sourceTags": {
+            "building": "yes",
+            "source": "Bing"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2017-11-29T00:04:40Z",
+            "osmVersion": 2,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7622395,
+                1.2787665
+              ],
+              [
+                103.7632244,
+                1.2781969
+              ],
+              [
+                103.7631911,
+                1.2781393
+              ],
+              [
+                103.763135,
+                1.2781717
+              ],
+              [
+                103.7630595,
+                1.2780413
+              ],
+              [
+                103.7621307,
+                1.2785784
+              ],
+              [
+                103.7622395,
+                1.2787665
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:325897242",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 325897242,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/325897242",
+          "sourceTags": {
+            "building": "yes",
+            "source": "Bing"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2015-02-01T13:58:42Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7742558,
+                1.2849204
+              ],
+              [
+                103.7743076,
+                1.2848894
+              ],
+              [
+                103.7743572,
+                1.2849742
+              ],
+              [
+                103.774409,
+                1.2849001
+              ],
+              [
+                103.7743782,
+                1.2848472
+              ],
+              [
+                103.7744382,
+                1.2848114
+              ],
+              [
+                103.7739802,
+                1.2840448
+              ],
+              [
+                103.7737977,
+                1.2841537
+              ],
+              [
+                103.7742558,
+                1.2849204
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241146",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241146,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241146",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7701952,
+                1.2876587
+              ],
+              [
+                103.7702377,
+                1.2877281
+              ],
+              [
+                103.7703571,
+                1.2876549
+              ],
+              [
+                103.7703145,
+                1.2875855
+              ],
+              [
+                103.7701952,
+                1.2876587
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241147",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241147,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241147",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7686449,
+                1.288548
+              ],
+              [
+                103.7685364,
+                1.2886185
+              ],
+              [
+                103.7685879,
+                1.2886976
+              ],
+              [
+                103.7686963,
+                1.2886271
+              ],
+              [
+                103.7686449,
+                1.288548
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241150",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241150,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241150",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7684166,
+                1.2872946
+              ],
+              [
+                103.7684424,
+                1.2873384
+              ],
+              [
+                103.7685132,
+                1.2872966
+              ],
+              [
+                103.7684873,
+                1.2872528
+              ],
+              [
+                103.7684166,
+                1.2872946
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241151",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241151,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241151",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.767209,
+                1.2875344
+              ],
+              [
+                103.7672309,
+                1.2875713
+              ],
+              [
+                103.7673938,
+                1.2874745
+              ],
+              [
+                103.7673719,
+                1.2874376
+              ],
+              [
+                103.767209,
+                1.2875344
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241152",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241152,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241152",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7667202,
+                1.2873881
+              ],
+              [
+                103.7667585,
+                1.2874588
+              ],
+              [
+                103.7668719,
+                1.2873974
+              ],
+              [
+                103.7668336,
+                1.2873267
+              ],
+              [
+                103.7667202,
+                1.2873881
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241153",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241153,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241153",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7671718,
+                1.2880266
+              ],
+              [
+                103.7672528,
+                1.2879801
+              ],
+              [
+                103.7672405,
+                1.2879586
+              ],
+              [
+                103.7671595,
+                1.2880052
+              ],
+              [
+                103.7671718,
+                1.2880266
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241154",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241154,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241154",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7675967,
+                1.2878496
+              ],
+              [
+                103.7676185,
+                1.2878898
+              ],
+              [
+                103.7676826,
+                1.287855
+              ],
+              [
+                103.7676607,
+                1.2878148
+              ],
+              [
+                103.7675967,
+                1.2878496
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241155",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241155,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241155",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.766715,
+                1.2884707
+              ],
+              [
+                103.7667377,
+                1.2885057
+              ],
+              [
+                103.7668014,
+                1.2884644
+              ],
+              [
+                103.7667787,
+                1.2884294
+              ],
+              [
+                103.766715,
+                1.2884707
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241156",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241156,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241156",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7667682,
+                1.288969
+              ],
+              [
+                103.766826,
+                1.2889336
+              ],
+              [
+                103.7668031,
+                1.2888962
+              ],
+              [
+                103.7667453,
+                1.2889316
+              ],
+              [
+                103.7667682,
+                1.288969
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241157",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241157,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241157",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7661844,
+                1.2888297
+              ],
+              [
+                103.7662422,
+                1.2887931
+              ],
+              [
+                103.7662187,
+                1.288756
+              ],
+              [
+                103.7661609,
+                1.2887926
+              ],
+              [
+                103.7661844,
+                1.2888297
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241158",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241158,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241158",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7670591,
+                1.287696
+              ],
+              [
+                103.76708,
+                1.2877313
+              ],
+              [
+                103.7671396,
+                1.2876961
+              ],
+              [
+                103.7671187,
+                1.2876607
+              ],
+              [
+                103.7670591,
+                1.287696
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241159",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241159,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241159",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7681342,
+                1.2871138
+              ],
+              [
+                103.768194,
+                1.2870786
+              ],
+              [
+                103.7681716,
+                1.2870406
+              ],
+              [
+                103.7681118,
+                1.2870759
+              ],
+              [
+                103.7681342,
+                1.2871138
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241160",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241160,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241160",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7682347,
+                1.2870602
+              ],
+              [
+                103.7682944,
+                1.2870249
+              ],
+              [
+                103.7682721,
+                1.286987
+              ],
+              [
+                103.7682123,
+                1.2870222
+              ],
+              [
+                103.7682347,
+                1.2870602
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241161",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241161,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241161",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7703179,
+                1.2861621
+              ],
+              [
+                103.7703708,
+                1.2861309
+              ],
+              [
+                103.7703483,
+                1.2860929
+              ],
+              [
+                103.7702954,
+                1.286124
+              ],
+              [
+                103.7703179,
+                1.2861621
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241162",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241162,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241162",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7694907,
+                1.286375
+              ],
+              [
+                103.7695499,
+                1.2863401
+              ],
+              [
+                103.7695273,
+                1.2863017
+              ],
+              [
+                103.7694681,
+                1.2863366
+              ],
+              [
+                103.7694907,
+                1.286375
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241163",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241163,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241163",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.770117,
+                1.2854522
+              ],
+              [
+                103.7702174,
+                1.2853932
+              ],
+              [
+                103.7701792,
+                1.2853284
+              ],
+              [
+                103.7700789,
+                1.2853874
+              ],
+              [
+                103.770117,
+                1.2854522
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241164",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241164,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241164",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7696668,
+                1.2857355
+              ],
+              [
+                103.7697743,
+                1.2856685
+              ],
+              [
+                103.7697367,
+                1.2856081
+              ],
+              [
+                103.7696292,
+                1.2856752
+              ],
+              [
+                103.7696668,
+                1.2857355
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241165",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241165,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241165",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:06Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.767913,
+                1.286783
+              ],
+              [
+                103.7680134,
+                1.2867204
+              ],
+              [
+                103.7679725,
+                1.2866549
+              ],
+              [
+                103.7678722,
+                1.2867175
+              ],
+              [
+                103.767913,
+                1.286783
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241166",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241166,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241166",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:07Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.767697,
+                1.2869116
+              ],
+              [
+                103.7677997,
+                1.2868467
+              ],
+              [
+                103.767757,
+                1.2867791
+              ],
+              [
+                103.7676543,
+                1.2868441
+              ],
+              [
+                103.767697,
+                1.2869116
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241167",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241167,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241167",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:07Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7674857,
+                1.2870379
+              ],
+              [
+                103.7675848,
+                1.2869789
+              ],
+              [
+                103.7675419,
+                1.2869068
+              ],
+              [
+                103.7674428,
+                1.2869658
+              ],
+              [
+                103.7674857,
+                1.2870379
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241168",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241168,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241168",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:07Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.767148,
+                1.2872385
+              ],
+              [
+                103.7672531,
+                1.2871736
+              ],
+              [
+                103.7672094,
+                1.2871029
+              ],
+              [
+                103.7671044,
+                1.2871678
+              ],
+              [
+                103.767148,
+                1.2872385
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241169",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241169,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241169",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:07Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.766415,
+                1.2876669
+              ],
+              [
+                103.7665153,
+                1.2876044
+              ],
+              [
+                103.7664723,
+                1.2875355
+              ],
+              [
+                103.766372,
+                1.287598
+              ],
+              [
+                103.766415,
+                1.2876669
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455241170",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455241170,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455241170",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T07:33:07Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7662556,
+                1.287674
+              ],
+              [
+                103.7661517,
+                1.2877354
+              ],
+              [
+                103.7661918,
+                1.2878032
+              ],
+              [
+                103.7662956,
+                1.2877418
+              ],
+              [
+                103.7662556,
+                1.287674
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:455248957",
+        "properties": {
+          "kind": "building",
+          "name": "",
+          "osm_id": 455248957,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/455248957",
+          "sourceTags": {
+            "building": "yes"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2016-11-23T08:48:24Z",
+            "osmVersion": 1,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                103.7703453,
+                1.2852464
+              ],
+              [
+                103.7702391,
+                1.2853171
+              ],
+              [
+                103.7702745,
+                1.2853702
+              ],
+              [
+                103.7703807,
+                1.2852994
+              ],
+              [
+                103.7703453,
+                1.2852464
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "id": "osm:way:557975391",
+        "properties": {
+          "kind": "coastline",
+          "name": "Coastline of Singapore",
+          "osm_id": 557975391,
+          "osm_type": "way",
+          "source": "https://www.openstreetmap.org/way/557975391",
+          "sourceTags": {
+            "name": "Coastline of Singapore",
+            "name:en": "Coastline of Singapore",
+            "name:ms": "Garis pantai Singapura",
+            "name:ta": "சிங்கப்பூரின் கடற்கரையோரம்",
+            "name:zh": "新加坡海岸线",
+            "name:zh-Hans": "新加坡海岸线",
+            "name:zh-Hant": "新加坡海岸綫",
+            "natural": "coastline",
+            "source": "Bing (DigitalGlobe-2010)"
+          },
+          "vertical": {
+            "schema": "osm-height-tags/1",
+            "tags": {},
+            "osmTimestamp": "2025-12-02T16:39:16Z",
+            "osmVersion": 26,
+            "invalid": []
+          }
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              103.7586767,
+              1.2991799
+            ],
+            [
+              103.7587213,
+              1.2991032
+            ],
+            [
+              103.7587472,
+              1.2990225
+            ],
+            [
+              103.7590717,
+              1.2987487
+            ],
+            [
+              103.759373,
+              1.2983883
+            ],
+            [
+              103.7595523,
+              1.2979965
+            ],
+            [
+              103.7601708,
+              1.2973363
+            ],
+            [
+              103.7606524,
+              1.2969086
+            ],
+            [
+              103.7606774,
+              1.2968847
+            ],
+            [
+              103.7608859,
+              1.2966919
+            ],
+            [
+              103.7614588,
+              1.2960326
+            ],
+            [
+              103.7615825,
+              1.2959369
+            ],
+            [
+              103.7618965,
+              1.2958599
+            ],
+            [
+              103.7619133,
+              1.2957185
+            ],
+            [
+              103.7619612,
+              1.2955987
+            ],
+            [
+              103.7621926,
+              1.2953581
+            ],
+            [
+              103.7622002,
+              1.2952151
+            ],
+            [
+              103.762109,
+              1.2950741
+            ],
+            [
+              103.7620419,
+              1.2951278
+            ],
+            [
+              103.7618968,
+              1.2949392
+            ],
+            [
+              103.7618995,
+              1.2948884
+            ],
+            [
+              103.7620704,
+              1.2947722
+            ],
+            [
+              103.7621178,
+              1.2947811
+            ],
+            [
+              103.76225,
+              1.2949584
+            ],
+            [
+              103.7622215,
+              1.294978
+            ],
+            [
+              103.762381,
+              1.2951868
+            ],
+            [
+              103.7624769,
+              1.2952063
+            ],
+            [
+              103.7625916,
+              1.2951704
+            ],
+            [
+              103.7626978,
+              1.2951147
+            ],
+            [
+              103.7628102,
+              1.2950269
+            ],
+            [
+              103.7628878,
+              1.2949242
+            ],
+            [
+              103.7629741,
+              1.2947408
+            ],
+            [
+              103.7630035,
+              1.2945814
+            ],
+            [
+              103.762947,
+              1.2945114
+            ],
+            [
+              103.7629855,
+              1.2944756
+            ],
+            [
+              103.7629978,
+              1.2944642
+            ],
+            [
+              103.7630119,
+              1.294433
+            ],
+            [
+              103.7628599,
+              1.2943026
+            ],
+            [
+              103.7628017,
+              1.2942229
+            ],
+            [
+              103.7626045,
+              1.2938997
+            ],
+            [
+              103.7625731,
+              1.2939178
+            ],
+            [
+              103.7625179,
+              1.2938239
+            ],
+            [
+              103.7619678,
+              1.2928701
+            ],
+            [
+              103.7619541,
+              1.2928501
+            ],
+            [
+              103.7620182,
+              1.2928103
+            ],
+            [
+              103.7618731,
+              1.2925584
+            ],
+            [
+              103.7618182,
+              1.2924662
+            ],
+            [
+              103.7615205,
+              1.2919666
+            ],
+            [
+              103.7614739,
+              1.2918884
+            ],
+            [
+              103.7610938,
+              1.2912505
+            ],
+            [
+              103.7609368,
+              1.2909869
+            ],
+            [
+              103.7602464,
+              1.2913981
+            ],
+            [
+              103.7601473,
+              1.2912318
+            ],
+            [
+              103.7608335,
+              1.2908232
+            ],
+            [
+              103.7606878,
+              1.2905786
+            ],
+            [
+              103.7610125,
+              1.2903852
+            ],
+            [
+              103.770661,
+              1.2846483
+            ],
+            [
+              103.7722997,
+              1.2836751
+            ],
+            [
+              103.7690958,
+              1.2783512
+            ],
+            [
+              103.7667316,
+              1.2796597
+            ],
+            [
+              103.7564385,
+              1.2858114
+            ],
+            [
+              103.7529838,
+              1.2852976
+            ],
+            [
+              103.750146,
+              1.280484
+            ],
+            [
+              103.770638,
+              1.2682079
+            ],
+            [
+              103.7768424,
+              1.2786755
+            ],
+            [
+              103.7865584,
+              1.2727904
+            ],
+            [
+              103.7850641,
+              1.2702416
+            ],
+            [
+              103.7785256,
+              1.2591831
+            ],
+            [
+              103.7854677,
+              1.2550021
+            ],
+            [
+              103.7917151,
+              1.2654425
+            ],
+            [
+              103.795236,
+              1.2715192
+            ],
+            [
+              103.7952699,
+              1.2715543
+            ],
+            [
+              103.7954763,
+              1.2714276
+            ],
+            [
+              103.7955207,
+              1.2713644
+            ],
+            [
+              103.7955418,
+              1.2712955
+            ],
+            [
+              103.7955388,
+              1.271207
+            ],
+            [
+              103.7952467,
+              1.2706937
+            ],
+            [
+              103.7952902,
+              1.2706533
+            ],
+            [
+              103.7951769,
+              1.2704617
+            ],
+            [
+              103.7952419,
+              1.270422
+            ],
+            [
+              103.7953219,
+              1.2705545
+            ],
+            [
+              103.7954102,
+              1.2704871
+            ],
+            [
+              103.795416,
+              1.270448
+            ],
+            [
+              103.7953765,
+              1.2703694
+            ],
+            [
+              103.7953854,
+              1.2703314
+            ],
+            [
+              103.7954219,
+              1.2703063
+            ],
+            [
+              103.795609,
+              1.270198
+            ],
+            [
+              103.7955337,
+              1.2700688
+            ],
+            [
+              103.7962125,
+              1.2696566
+            ],
+            [
+              103.7964179,
+              1.2697904
+            ],
+            [
+              103.7965433,
+              1.2697106
+            ],
+            [
+              103.7971371,
+              1.2701167
+            ],
+            [
+              103.7973034,
+              1.2700277
+            ],
+            [
+              103.7973599,
+              1.2699322
+            ],
+            [
+              103.7973898,
+              1.2698353
+            ],
+            [
+              103.7974041,
+              1.2697457
+            ],
+            [
+              103.7973847,
+              1.269684
+            ],
+            [
+              103.7973368,
+              1.2696104
+            ],
+            [
+              103.797235,
+              1.2694673
+            ],
+            [
+              103.7972795,
+              1.2694198
+            ],
+            [
+              103.7972513,
+              1.269371
+            ],
+            [
+              103.7972277,
+              1.2692657
+            ],
+            [
+              103.7972307,
+              1.2692069
+            ],
+            [
+              103.7972504,
+              1.2691615
+            ],
+            [
+              103.7972855,
+              1.2691194
+            ],
+            [
+              103.7975361,
+              1.2690059
+            ],
+            [
+              103.7975845,
+              1.2689702
+            ],
+            [
+              103.7976207,
+              1.2688606
+            ],
+            [
+              103.7976689,
+              1.2685931
+            ],
+            [
+              103.79762,
+              1.2685629
+            ],
+            [
+              103.7976224,
+              1.268478
+            ],
+            [
+              103.797668,
+              1.268439
+            ],
+            [
+              103.7977122,
+              1.2684169
+            ],
+            [
+              103.7977681,
+              1.2684459
+            ],
+            [
+              103.7977659,
+              1.2684959
+            ],
+            [
+              103.7979531,
+              1.268735
+            ],
+            [
+              103.7979924,
+              1.2687303
+            ],
+            [
+              103.798037,
+              1.2687308
+            ],
+            [
+              103.7981706,
+              1.2687857
+            ],
+            [
+              103.798201,
+              1.2687911
+            ],
+            [
+              103.7982439,
+              1.2687647
+            ],
+            [
+              103.7982633,
+              1.2687664
+            ],
+            [
+              103.7982867,
+              1.2687877
+            ],
+            [
+              103.7982933,
+              1.2688159
+            ],
+            [
+              103.7982908,
+              1.2688472
+            ],
+            [
+              103.7983274,
+              1.2688668
+            ],
+            [
+              103.7983394,
+              1.268844
+            ],
+            [
+              103.7983419,
+              1.268827
+            ],
+            [
+              103.7983397,
+              1.2687979
+            ],
+            [
+              103.7983283,
+              1.2687468
+            ],
+            [
+              103.7983448,
+              1.2687408
+            ],
+            [
+              103.7983568,
+              1.2687932
+            ],
+            [
+              103.7983593,
+              1.2688241
+            ],
+            [
+              103.7983546,
+              1.2688564
+            ],
+            [
+              103.7983985,
+              1.2688813
+            ],
+            [
+              103.7984051,
+              1.2688627
+            ],
+            [
+              103.7984083,
+              1.2688343
+            ],
+            [
+              103.7984035,
+              1.2688058
+            ],
+            [
+              103.7983965,
+              1.2687636
+            ],
+            [
+              103.7983762,
+              1.2686666
+            ],
+            [
+              103.7984012,
+              1.2686572
+            ],
+            [
+              103.7984188,
+              1.2686332
+            ],
+            [
+              103.7984201,
+              1.2686022
+            ],
+            [
+              103.7983946,
+              1.2684943
+            ],
+            [
+              103.7983986,
+              1.2684506
+            ],
+            [
+              103.7984248,
+              1.2684164
+            ],
+            [
+              103.7986907,
+              1.2682108
+            ],
+            [
+              103.798755,
+              1.2681845
+            ],
+            [
+              103.7988162,
+              1.2681944
+            ],
+            [
+              103.799017,
+              1.2682774
+            ],
+            [
+              103.7991756,
+              1.2681405
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "import_diagnostics": {
+    "selectedFeatures": 32,
+    "omitted": [
+      {
+        "id": "osm:relation:15401088",
+        "reason": "Error: Missing relation member way"
+      }
+    ],
+    "rawElements": 3221,
+    "selection": "OSM source tags: building/building:part, industrial/port areas, pier, breakwater, coastline. Points and untagged ways excluded; no generated terminals/cranes/land."
+  }
+}

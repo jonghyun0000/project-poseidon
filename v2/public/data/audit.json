@@ -1,0 +1,316 @@
+{
+  "schema": "poseidon-v2-asset-audit/1",
+  "importedAt": "2026-10-14T04:09:08.572Z",
+  "source": {
+    "project": "Project Poseidon legacy",
+    "rootAlias": "POSEIDON_LEGACY",
+    "head": "d83b5142173d0afe6566d055a51dd3556c521daf",
+    "absolutePathPublished": false,
+    "mode": "read-only import; original service and paused research unchanged"
+  },
+  "files": [
+    {
+      "file": "ships.json",
+      "bytes": 12615,
+      "sha256": "480797221c0808f415fe743cf54305944682e6a23ef0c566a620e7c74bb776df",
+      "sourceFiles": [
+        {
+          "path": "web/public/console/ships.js",
+          "bytes": 3187,
+          "sha256": "91694b3e0377df42301c472791628dc23ac480e12384782eec42bc4127c26704"
+        },
+        {
+          "path": "web/public/console/ship-profile-data.js",
+          "bytes": 4153,
+          "sha256": "ff6f641137ee8ebef8266e7bbc9ced290d2685f625aa85b894385fa65cefff52"
+        }
+      ],
+      "license": "Primary-source factual reference data; source links retained",
+      "records": 12,
+      "checkedAt": "2026-10-03",
+      "limits": [
+        "maxSpeedKn, accelSeconds and turnSeconds are illustrative controls, not sea-trial performance.",
+        "designDraftM is published reference draft, not actual operating draft. Missing values remain null."
+      ]
+    },
+    {
+      "file": "ports.json",
+      "bytes": 11321562,
+      "sha256": "85800970e920232d15f54f37d748bce9894dfc4829f595bd67417f4cfdad2ab5",
+      "sourceFiles": [
+        {
+          "path": "data/static/ports/manifest.json",
+          "bytes": 16598,
+          "sha256": "d7a7c242f0d9528160f39a2c72cc8181128d7433d93967a325f54fe64ab34767"
+        },
+        {
+          "path": "data/static/ports/catalogs/9211d92725cd1f178e5a1c0e7d4f6652ced8de1381d41e4b49914f61c0e3e15c.json",
+          "bytes": 11379670,
+          "sha256": "9211d92725cd1f178e5a1c0e7d4f6652ced8de1381d41e4b49914f61c0e3e15c"
+        }
+      ],
+      "license": "UNECE UN/LOCODE and NGA WPI; exact source and license statements in manifest.sources",
+      "records": 18582,
+      "located": 14057,
+      "missingCoordinates": 4525,
+      "countries": 234,
+      "builtAt": "2026-09-12T08:44:52.124374Z",
+      "limits": [
+        "총계는 항구·항만 위치·시설 레코드 수입니다. 같은 UN/LOCODE의 개별 WPI 시설은 별도로 포함될 수 있습니다.",
+        "UN/LOCODE의 항만 기능과 NGA WPI 수록 범위를 합쳤으며 모든 어항·마리나·신규 항만의 완전 수록을 보증하지 않습니다.",
+        "좌표는 위치 참조점입니다. UN/LOCODE는 도시·지역 대표점(1분 단위)일 수 있고 선석·항구 입구·안전한 항로점이 아닙니다.",
+        "항구 선택은 출발·도착 참조점만 입력합니다. 중간 항로·항만 접근·수심·통항 가능성은 별도로 검토해야 합니다.",
+        "항만 기능1에는 과거 판본의 내륙 수운항이 남아 있을 수 있으므로 해항/내륙항을 추정해 분류하지 않았습니다.",
+        "좌표 누락·불일치 자료는 검색에 남기며 지도나 항로 입력에 추정 좌표를 사용하지 않습니다."
+      ]
+    },
+    {
+      "file": "route.json",
+      "bytes": 12855,
+      "sha256": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+      "sourceFiles": [
+        {
+          "path": "data/routing/plans/83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50.json",
+          "bytes": 12855,
+          "sha256": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50"
+        }
+      ],
+      "license": "EUPL-1.2",
+      "copy": "byte-identical",
+      "createdAt": "2026-09-12T10:06:10.086299+00:00",
+      "waypoints": 40,
+      "distanceNm": 2580.5643436453943,
+      "scope": "network_segment_only",
+      "departureGapNm": 0.5261533135180315,
+      "arrivalGapNm": 1.2738539701984355
+    },
+    {
+      "file": "harbor-busan.json",
+      "bytes": 32027,
+      "sha256": "9f6e5044248e6e76272cdfbf4954f4bfd12a80b2fa32c07d1cb536809dc6087b",
+      "sourceFiles": [
+        {
+          "path": "web/public/console/harbors/packs/9f6e5044248e6e76272cdfbf4954f4bfd12a80b2fa32c07d1cb536809dc6087b.json",
+          "bytes": 32027,
+          "sha256": "9f6e5044248e6e76272cdfbf4954f4bfd12a80b2fa32c07d1cb536809dc6087b"
+        }
+      ],
+      "license": "ODbL-1.0 — © OpenStreetMap contributors",
+      "copy": "byte-identical",
+      "packId": "KRPUS-pilot",
+      "updatedAt": "2026-10-03T01:08:44.210392+00:00",
+      "coverage": {
+        "bbox": [
+          129.086,
+          35.083,
+          129.106,
+          35.11
+        ],
+        "definition": "BPA 북항 위치도의 감만·신선대와 접근 해역 배치를 대조한 연구 추출 구역. 공식 항계 아님.",
+        "entire_port": false,
+        "name": "신선대·감만 일부와 인접 해역",
+        "scope": "reviewed_facility_sector",
+        "status": "facilities_partial"
+      },
+      "capabilities": {
+        "approach_reviewed": false,
+        "chart": false,
+        "depth": false,
+        "facilities": true,
+        "reference_point": true
+      }
+    },
+    {
+      "file": "harbor-singapore.json",
+      "bytes": 1108772,
+      "sha256": "0dc3f2236ce5c51fd4fcd9da4707449e5ec024601a72a3422a978d3a1f7f16f3",
+      "sourceFiles": [
+        {
+          "path": "web/public/console/harbors/packs/0dc3f2236ce5c51fd4fcd9da4707449e5ec024601a72a3422a978d3a1f7f16f3.json",
+          "bytes": 1108772,
+          "sha256": "0dc3f2236ce5c51fd4fcd9da4707449e5ec024601a72a3422a978d3a1f7f16f3"
+        }
+      ],
+      "license": "ODbL-1.0 — © OpenStreetMap contributors",
+      "copy": "byte-identical",
+      "packId": "SGSIN-reference",
+      "updatedAt": "2026-09-26T22:56:00.724262+00:00",
+      "coverage": {
+        "bbox": [
+          103.845,
+          1.278333,
+          103.855,
+          1.288333
+        ],
+        "definition": "항구 대표점 주변 0.01° 일부 구역 · 전체 항만 아님",
+        "entire_port": false,
+        "name": "대표점 주변 일부 구역",
+        "scope": "catalog_reference_point_sector_not_entire_port",
+        "status": "facilities_partial"
+      },
+      "capabilities": {
+        "approach_reviewed": false,
+        "chart": false,
+        "depth": false,
+        "facilities": true,
+        "reference_point": true
+      }
+    },
+    {
+      "file": "licenses/LICENSE-EUPL-1.2.txt",
+      "bytes": 14147,
+      "sha256": "b2a251cd9bfe08db1891f4f5d771d36e3d4fbd7d4df66df8ece67371b0ffd51f",
+      "sourceFiles": [
+        {
+          "path": "data/static/routing/LICENSE-EUPL-1.2.txt",
+          "bytes": 14147,
+          "sha256": "b2a251cd9bfe08db1891f4f5d771d36e3d4fbd7d4df66df8ece67371b0ffd51f"
+        }
+      ],
+      "license": "EUPL-1.2",
+      "copy": "byte-identical"
+    },
+    {
+      "file": "licenses/SeaRoute-README.md",
+      "bytes": 6388,
+      "sha256": "29a2e6d729d0b5d2b84cf8830918cb685c5f1dd40ab2b4750efb4324838563ae",
+      "sourceFiles": [
+        {
+          "path": "data/static/routing/README-upstream.md",
+          "bytes": 6388,
+          "sha256": "29a2e6d729d0b5d2b84cf8830918cb685c5f1dd40ab2b4750efb4324838563ae"
+        }
+      ],
+      "license": "EUPL-1.2",
+      "copy": "byte-identical"
+    },
+    {
+      "file": "licenses/OpenStreetMap-NOTICE.md",
+      "bytes": 819,
+      "sha256": "a9182cc1b3cc37a8b0aad62a4fc8efd3d5199a5f05bc594a431dc0aa5b0dcfec",
+      "sourceFiles": [
+        {
+          "path": "web/public/console/harbors/LICENSE.md",
+          "bytes": 819,
+          "sha256": "a9182cc1b3cc37a8b0aad62a4fc8efd3d5199a5f05bc594a431dc0aa5b0dcfec"
+        }
+      ],
+      "license": "ODbL-1.0 source attribution notice",
+      "copy": "byte-identical"
+    },
+    {
+      "file": "coast.geojson",
+      "bytes": 1080621,
+      "sha256": "19ddddf0984282d6a27985d6f0bcc6668d0ab0e6391aaaaeee93ada4a01e6b6e",
+      "exportedAt": "2026-10-14T04:09:59.950350+00:00",
+      "sourceFiles": [
+        {
+          "path": "data/static/natural-earth-10m/source.json",
+          "sha256": "0db88660454d965229c7e5afe5297ea635e12154c7438c636854c982ea919832",
+          "bytes": 273
+        },
+        {
+          "path": "data/static/natural-earth-10m/ne_10m_land.shp",
+          "sha256": "4cad3a49bc75c1a4c2f3d7efae04f2f8e63151c96764b2658effabf524331fa6",
+          "bytes": 7166824
+        },
+        {
+          "path": "data/static/natural-earth-10m/ne_10m_land.shx",
+          "sha256": "f3b02a190c3020eeafd0f48de982619826b57ecd853cbc68e4fc049652891a04",
+          "bytes": 188
+        },
+        {
+          "path": "data/static/natural-earth-10m/ne_10m_land.dbf",
+          "sha256": "e422520372e65c6fb8220888580e5331d04699bcd71c27e53ad42e241a531cbd",
+          "bytes": 350
+        },
+        {
+          "path": "data/static/natural-earth-10m/ne_10m_land.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "bytes": 145
+        }
+      ],
+      "license": "Natural Earth public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "source": {
+        "source": "Natural Earth 1:10 million land, v5.1.1",
+        "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+        "sha256_zip": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+        "scale_note": "1:10 million map scale, not 10 metre resolution"
+      },
+      "sourceVersion": "5.1.1",
+      "sourceScale": "1:10 million",
+      "simplificationDegrees": 0.06,
+      "coordinateDecimals": 4,
+      "preserveTopology": true,
+      "sourceFeaturesRetained": 11,
+      "purpose": "display_only",
+      "excludedUses": [
+        "land screening",
+        "collision detection",
+        "forecast validation",
+        "navigation",
+        "depth or clearance assessment"
+      ]
+    }
+  ],
+  "learning": {
+    "observedAt": "2026-10-14T04:09:08.571Z",
+    "sourceStatusUpdatedAt": "2026-10-14T00:51:33.301509+00:00",
+    "modelFilePresent": false,
+    "deployedModelValidated": null,
+    "status": "waiting_new_period",
+    "reasons": [
+      "insufficient_temporal_rows_stations_or_72h_blocks",
+      "insufficient_spatial_rows_stations_or_72h_blocks"
+    ],
+    "counts": {
+      "cycles": 82,
+      "eligible": 31564,
+      "excluded": 63894,
+      "exclusions": {
+        "cycle_provenance_unavailable": 105,
+        "feature_time_outside_coverage": 1283,
+        "invalid_sample_value_or_provenance": 61449,
+        "outside_physical_or_clean_range": 1162
+      },
+      "queried": 95458,
+      "stations": 31,
+      "truncated": false
+    },
+    "policy_hash": "6afc515564928afafc29d3c7a3821b96701f1956926d515f149fdb36e3ad085e",
+    "last_attempt_at": "2026-10-14T00:51:33.301509+00:00",
+    "last_evaluated_valid_time": "2026-10-13T12:01:12+00:00",
+    "evaluation_reserved_at": "2026-10-13T12:36:44.315432+00:00",
+    "scope": "Read-only snapshot of original legacy learner; not V2 training or prospective candidate approval.",
+    "sourceFiles": [
+      {
+        "path": "data/models/autolearn/status.json",
+        "sha256": "17c3bfd3f5b8ac553f05055e477f7b34c685a5e9a89279fb54eca100f9c352dc"
+      },
+      {
+        "path": "data/models/autolearn/state.json",
+        "sha256": "767e301daff5d173868b2bc32383bc8715389c92b544ed81d63ab29c7ddc19a0"
+      }
+    ]
+  },
+  "prospective": {
+    "report": "reports/release/phase69/r14-prospective-cohort-registration-r6.json",
+    "sha256": "51b2dae7642b9e97d44a5f29253821094ade2f76f5a061dc4151b1678a597269",
+    "registeredAt": "2026-10-13T13:08:16.180160+00:00",
+    "candidateKernelSha256": "c54c4939a546c5f09b0b42768339751a15237a32ef081f49d219999681e00df5",
+    "futureForecastReceiptsAtReportTime": 0,
+    "futureObservationRowsAtReportTime": 0,
+    "policyHash": "6afc515564928afafc29d3c7a3821b96701f1956926d515f149fdb36e3ad085e",
+    "holdoutHours": 288,
+    "operationalApproval": false,
+    "status": "paused research report; no new worker started by this import"
+  },
+  "priorChecks": {
+    "general": 1027,
+    "scientific": 91,
+    "source": "HANDOFF.md — 2026-10-13 KST22:55",
+    "rerunForV2": false,
+    "scope": "Prior legacy software/scientific checks; not independent future or real-vessel validation"
+  }
+}

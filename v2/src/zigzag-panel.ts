@@ -1,0 +1,29 @@
+import {MMG_REFERENCE,MMG_SCENARIOS} from './core/mmg-reference';
+import type {MmgBenchmark,MmgScenarioId,MmgZigzag} from './core/mmg-reference';
+import {getMmgAssumptionAudit} from './core/mmg-assumptions';
+import {escapeHTML as e,fmt} from './data';
+const signed=(x:number|null)=>x===null?'—':(x>0?'+':'')+fmt(x,3)+'°';
+export function scenarioControls(id:MmgScenarioId,busy:boolean):string {
+  return '<label class="field-label" for="mmg-scenario">프로펠러 위치 비교 조건</label><select id="mmg-scenario" '+(busy?'disabled':'')+'>'+Object.values(MMG_SCENARIOS).map(s=>'<option value="'+s.id+'" '+(id===s.id?'selected':'')+'>'+e(s.label)+'</option>').join('')+'</select>';
+}
+export function assumptionPanel():string {
+  const a=getMmgAssumptionAudit();
+  return '<details id="mmg-assumptions"><summary>저항·프로펠러 위치의 공개 자료 대조</summary><div class="table-wrap"><table><thead><tr><th>자료 / 조건</th><th>원 값 / 정의</th><th>같은 정의로 변환</th><th>L7 적용 판정</th></tr></thead><tbody><tr><td>2015 L3 captive → 기존 L7 근사</td><td>R0′=0.022 · q L d 기준</td><td>기존 상수 유지</td><td>L7 저항 외삽 미재현</td></tr><tr><td>Dogrul 2020 표7 · 축척1:58</td><td>CT EFD 재인용 0.004110 / CFD 0.004176 · q S 기준</td><td>R0′ '+fmt(a.efdR0,7)+' / '+fmt(a.cfdR0,7)+'</td><td>다른 축척·bare hull 자료 · 자동 대체 없음</td></tr><tr><td>OU 2014 · 축척1:100</td><td>FP=0/AP=1, aft + · 측정 평면 X=0.98</td><td>midship/forward +: xP/L=0.5−X=−0.48</td><td>위치 감도만 · 2015 L7 확인 안 됨</td></tr><tr><td>NMRI / Chalmers · 다른 모형</td><td>NMRI midship 평면 +0.4825 / Chalmers CFD −0.4825</td><td>xP/L=−0.4825</td><td>원 부호/축 해석 구분 · L7 직접 대응 없음</td></tr><tr><td>NMRI 공식 비교 조건</td><td>L=5.5172m / S=8.0838m² / Re=4.6×10⁶ / Fr=0</td><td>중간선 원점 · 저항 원 값 미제공</td><td>표7 자유수면 CT와 같은 시험 아님</td></tr></tbody></table></div><p class="micro muted">저항 변환은 R0′=CT×S/(L×d)이며 S=27,194m², L=320m, d=20.8m의 원 제원 비를 사용합니다. CT 재인용값은 원 측정 자료를 확보한 것이 아닙니다. 이 정규화 대조는 서로 다른 축척의 저항 정확도 판정이 아닙니다.</p><p class="micro muted">정확한 L7 저항 재계산 값: <strong>미확정</strong>. 원 속도별 저항곡선·form factor/잔류성분·수온/점성·동일 적재/trim의 젖은 면적이 필요합니다. Schoenherr 마찰계수만 총저항 대신 넣지 않습니다. R0′=0.022를 모든 비교에서 유지해 위치 영향과 분리합니다. Chalmers 음의 평면 좌표를 MMG 축으로 해석한 대응도 감도 가정이며 독립 좌표 등록으로 검증하지 않았습니다.</p><p class="micro muted">'+a.evidence.sources.map(s=>'<a href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">'+e(s.id)+'</a>').join(' · ')+' · <a href="./data/mmg-assumptions.json" download>판본·SHA·조건/결측</a></p></details>';
+}
+function zigzagChart(t:MmgZigzag):string {
+  const rad=180/Math.PI,max=Math.ceil(Math.max(40,...t.samples.map(s=>Math.abs(s.headingRad*rad)))/10)*10;
+  const x=(seconds:number)=>50+620*seconds/160,y=(deg:number)=>220-180*deg/max;
+  const path=(value:(s:MmgZigzag['samples'][number])=>number)=>t.samples.map((s,i)=>(i?'L':'M')+x(s.timeS).toFixed(2)+' '+y(value(s)).toFixed(2)).join(' ');
+  const grid=[-max,-max/2,0,max/2,max].map(v=>'<line x1="50" x2="670" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#233945"/><text x="42" y="'+(y(v)+4)+'" text-anchor="end">'+v+'°</text>').join('')+[0,40,80,120,160].map(v=>'<line x1="'+x(v)+'" x2="'+x(v)+'" y1="40" y2="400" stroke="#233945"/><text x="'+x(v)+'" y="420" text-anchor="middle">'+v+'</text>').join('');
+  // Command path includes exact event instants, with a vertical jump at execute.
+  const points=[{timeS:0,value:t.initialRudderDeg},...t.events.filter(e=>e.kind==='execute').flatMap(e=>[{timeS:e.state.timeS,value:e.commandBeforeDeg},{timeS:e.state.timeS,value:e.commandAfterDeg}]),{timeS:160,value:t.samples.at(-1)!.commandRudderDeg}];
+  return '<svg id="mmg-zigzag-chart" class="mmg-chart" viewBox="0 0 720 440" role="img" aria-label="지그재그의 선수 방위, 실제 타각과 명령 타각 시간 그래프">'+grid+'<path d="'+points.map((p,i)=>(i?'L':'M')+x(p.timeS)+' '+y(p.value)).join(' ')+'" fill="none" stroke="#718895" stroke-width="1.5" stroke-dasharray="5 4"/><path d="'+path(s=>s.rudderRad*rad)+'" fill="none" stroke="#eab676" stroke-width="2"/><path d="'+path(s=>s.headingRad*rad)+'" fill="none" stroke="#66d6c4" stroke-width="2.5"/>'+t.events.filter(e=>e.kind==='peak'&&e.ordinal<=2).map(e=>'<circle cx="'+x(e.state.timeS)+'" cy="'+y(e.state.headingRad*rad)+'" r="4" fill="#66d6c4"/>').join('')+'<text x="360" y="438" text-anchor="middle">모형 시간 [s]</text></svg>';
+}
+export function zigzagPanel(result:MmgBenchmark,selected:number):string {
+  const t=result.zigzags.find(t=>t.initialRudderDeg===selected)||result.zigzags[0];
+  const rows=result.zigzags.flatMap(t=>{
+    const ref=MMG_REFERENCE.zigzagReference.find(r=>r.initialRudderDeg===t.initialRudderDeg)!;
+    return [0,1].map(i=>'<tr><td>'+(t.initialRudderDeg>0?'우현':'좌현')+' '+Math.abs(t.initialRudderDeg)+'/'+Math.abs(t.initialRudderDeg)+' · '+(i+1)+'차</td><td>'+fmt(t.overshootDeg[i],3)+'°</td><td>'+(ref.calculation[i]===null?'—':fmt(ref.calculation[i]!,1)+'°')+'</td><td>'+signed(t.comparison.calculation[i])+'</td><td>'+(ref.experiment[i]===null?'—':fmt(ref.experiment[i]!,1)+'°')+'</td><td>'+signed(t.comparison.experiment[i])+'</td></tr>');
+  }).join('');
+  return '<div class="mmg-result"><div class="analysis-title spaced"><h3>지그재그 방위·타 응답</h3><span class="tiny-badge">160 s · 4조건</span></div><label class="field-label" for="mmg-zigzag-case">그래프 조건</label><select id="mmg-zigzag-case">'+result.zigzags.map(t=>'<option value="'+t.initialRudderDeg+'" '+(t.initialRudderDeg===selected?'selected':'')+'>'+(t.initialRudderDeg>0?'우현 먼저':'좌현 먼저')+' · '+Math.abs(t.initialRudderDeg)+'/'+Math.abs(t.initialRudderDeg)+'°</option>').join('')+'</select>'+zigzagChart(t)+'<p class="micro muted">청록: 방위 · 주황: 실제 타 · 회색 점선: 명령. 타 명령은 방위 임계각에 도달할 때 반전합니다. 실제 타는 지정 타속도로 움직이며 순간 반전하지 않습니다. 점은 첫/둘째 방위 극값이며 OSA는 극값에서 임계각을 초과한 양입니다.</p><div class="table-wrap"><table id="mmg-zigzag-comparison"><thead><tr><th>시험 / OSA</th><th>이번 계산</th><th>논문 계산</th><th>계산 차이</th><th>논문 모형시험</th><th>시험 차이</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="micro muted">차이=이번 OSA−문헌 OSA [°]. 논문 표5가 제공하지 않는20/20의 둘째 값은 ‘—’이며 JSON에서는 null입니다. 문헌의 방위/타 원 시계열은 미확보입니다. 이번 그래프는 자체 계산이며 실선 정확도 수용 판정은 없습니다.</p></div>';
+}

@@ -1,0 +1,438 @@
+[
+  {
+    "id": "berlin",
+    "name": "Berlin Express",
+    "type": "컨테이너선",
+    "style": "container",
+    "lengthM": 399,
+    "beamM": 61,
+    "designDraftM": null,
+    "maxSpeedKn": 22,
+    "accelSeconds": 219.45000000000002,
+    "turnSeconds": 31.92,
+    "sourceUrl": "https://www.hapag-lloyd.com/de/services-information/cargo-fleet/vessels/vessel/berlin-express.html",
+    "color": "#328eab",
+    "sourceTitle": "Hapag-Lloyd · 선대 제원",
+    "facts": {
+      "lengthDefinition": "원천 Length · LOA/Lpp 미명시",
+      "imo": "9540118",
+      "extra": {
+        "deadweight": [
+          224995,
+          "t",
+          "재화중량 · 배수량과 다름"
+        ],
+        "power": [
+          58270,
+          "kW",
+          "최대 출력 · 원천 Max. Leistung"
+        ]
+      },
+      "note": "원천 속력 0.0 kn은 유효 성능 자료로 채택하지 않음"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "seat",
+    "name": "SEATRIUMPH",
+    "type": "초대형 원유운반선",
+    "style": "tanker",
+    "lengthM": 333,
+    "beamM": 60,
+    "designDraftM": null,
+    "maxSpeedKn": 15,
+    "accelSeconds": 183.15,
+    "turnSeconds": 26.64,
+    "sourceUrl": "https://www.thenamaris.com/fleets/thenamaris-fleet/tankers/",
+    "color": "#b9754e",
+    "sourceTitle": "Thenamaris · LOA/BEAM",
+    "facts": {
+      "lengthDefinition": "LOA",
+      "imo": "9783722",
+      "extra": {
+        "deadweight": [
+          299227,
+          "t",
+          "재화중량 · 배수량과 다름"
+        ],
+        "propulsion": [
+          "MAN B&W 7G80ME-C Mk9.5",
+          "text",
+          "원천 기관 표기"
+        ]
+      },
+      "note": "원천 건조사 Hyundai Heavy Industries · 적재 상태와 시운전 계수는 미확보"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "mayeda",
+    "name": "Al Mayeda",
+    "type": "LNG 운반선",
+    "style": "lng",
+    "lengthM": 345,
+    "beamM": 54,
+    "designDraftM": null,
+    "maxSpeedKn": 19,
+    "accelSeconds": 189.75000000000003,
+    "turnSeconds": 27.6,
+    "sourceUrl": "https://www.elengy.com/en/about-us/our-history",
+    "color": "#659fbe",
+    "sourceTitle": "Elengy · Al Mayeda 입항 기록",
+    "facts": {
+      "lengthDefinition": "원천 length · LOA/Lpp 미명시",
+      "extra": {
+        "cargo_capacity": [
+          267000,
+          "m3",
+          "LNG 화물 용적 · 2020 입항 기록"
+        ]
+      }
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "aurora",
+    "name": "Höegh Aurora",
+    "type": "자동차 운반선",
+    "style": "roro",
+    "lengthM": 199.9,
+    "beamM": 37.8,
+    "designDraftM": null,
+    "maxSpeedKn": 19,
+    "accelSeconds": 109.94500000000001,
+    "turnSeconds": 15.992,
+    "sourceUrl": "https://kommunikasjon.ntb.no/pressemelding/18191346/verdens-storste-og-mest-miljovennlige-biltransportskip-dopt?lang=no&publisherId=17848888",
+    "color": "#79a183",
+    "sourceTitle": "Höegh Autoliners · 공식 보도자료",
+    "facts": {
+      "lengthDefinition": "LOA",
+      "extra": {
+        "deadweight": [
+          25200,
+          "t",
+          "재화중량 · 배수량과 다름"
+        ],
+        "cargo_capacity": [
+          9100,
+          "CEU",
+          "자동차 적재 용량 · 실제 적재량 아님"
+        ]
+      }
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "stena",
+    "name": "Stena Hollandica",
+    "type": "로로 여객선",
+    "style": "ferry",
+    "lengthM": 240.9,
+    "beamM": 32,
+    "designDraftM": null,
+    "maxSpeedKn": 22,
+    "accelSeconds": 132.495,
+    "turnSeconds": 19.272000000000002,
+    "sourceUrl": "https://stenalinefreight.com/app/uploads/2021/07/ff-2021-spreads-low-res.pdf",
+    "color": "#377ec3",
+    "sourceTitle": "Stena Line · Freight Facts 2021",
+    "facts": {
+      "lengthDefinition": "원천 Length · LOA/Lpp 미명시",
+      "url": "https://stenalinefreight.com/app/uploads/2021/07/ff-2021-spreads-low-res.pdf",
+      "title": "Stena Line · Freight Facts 2021",
+      "verification": "primary_index",
+      "extra": {
+        "cargo_capacity": [
+          1200,
+          "persons",
+          "여객 정원 · 실제 적재 상태 아님"
+        ]
+      },
+      "note": "기존 2021/06 출처 보존; PDF 본문 직접 재조회 실패, 공식 자료 색인에서 치수 확인"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "queen",
+    "name": "Queen Mary 2",
+    "type": "대양 여객선",
+    "style": "liner",
+    "lengthM": 345.0336,
+    "beamM": 39.9288,
+    "designDraftM": 10.3632,
+    "maxSpeedKn": 26,
+    "accelSeconds": 189.76848,
+    "turnSeconds": 27.602688,
+    "sourceUrl": "https://www.cunard.com/content/dam/cunard/inventory-assets/ships/QM/1/qm2-deck-plan-october-2024.pdf",
+    "color": "#a44d55",
+    "sourceTitle": "Cunard · Queen Mary 2 deck plan October 2024",
+    "facts": {
+      "lengthDefinition": "원천 Length · LOA/Lpp 미명시",
+      "url": "https://www.cunard.com/content/dam/cunard/inventory-assets/ships/QM/1/qm2-deck-plan-october-2024.pdf",
+      "title": "Cunard · Queen Mary 2 deck plan October 2024",
+      "verification": "primary_index",
+      "conversion": {
+        "length": {
+          "value": 1132,
+          "unit": "ft",
+          "factor": 0.3048
+        },
+        "beam": {
+          "value": 131,
+          "unit": "ft",
+          "factor": 0.3048
+        },
+        "draft": {
+          "value": 34,
+          "unit": "ft",
+          "factor": 0.3048
+        }
+      },
+      "extra": {
+        "draft": [
+          10.3632,
+          "m",
+          "원천 Draft 34 ft · 적재 조건 미명시"
+        ],
+        "published_speed": [
+          28,
+          "kn",
+          "공식 안내 속력 · 시운전 곡선 아님"
+        ]
+      },
+      "note": "원천의 피트 값은 1 ft = 0.3048 m로 환산; 기존 9/qm2-deck-plans.pdf 직접 재조회 404"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "okeanos",
+    "name": "Okeanos Explorer",
+    "type": "해양 탐사선",
+    "style": "research",
+    "lengthM": 68,
+    "beamM": 13,
+    "designDraftM": 5.1,
+    "maxSpeedKn": 10,
+    "accelSeconds": 37.400000000000006,
+    "turnSeconds": 5.44,
+    "sourceUrl": "https://oceanexplorer.noaa.gov/technology/noaa-ship-okeanos-explorer/",
+    "color": "#579897",
+    "sourceTitle": "NOAA Ocean Exploration · 반올림된 미터 제원",
+    "facts": {
+      "lengthDefinition": "원천 Length · 반올림 미터값",
+      "extra": {
+        "draft": [
+          5.1,
+          "m",
+          "NOAA 원천 반올림 미터값 · 적재 상태 미명시"
+        ],
+        "published_speed": [
+          10,
+          "kn",
+          "원천 Speed · 시험 조건 미명시"
+        ]
+      },
+      "note": "NOAA가 병기한 반올림 미터값을 채택; 17 ft 정확 환산값으로 조용히 대체하지 않음"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "polarstern",
+    "name": "Polarstern",
+    "type": "쇄빙선",
+    "style": "icebreaker",
+    "lengthM": 118,
+    "beamM": 25,
+    "designDraftM": 11.2,
+    "maxSpeedKn": 16,
+    "accelSeconds": 64.9,
+    "turnSeconds": 9.44,
+    "sourceUrl": "https://www.awi.de/en/fleet-stations/research-vessel-and-cutter/research-vessel-and-icebreaker-polarstern.html",
+    "color": "#cb6f54",
+    "sourceTitle": "AWI · 선박 제원",
+    "facts": {
+      "lengthDefinition": "원천 Length · LOA/Lpp 미명시",
+      "extra": {
+        "draft": [
+          11.2,
+          "m",
+          "최대 흘수"
+        ],
+        "displacement": [
+          17277,
+          "t",
+          "최대 배수량"
+        ],
+        "lightship": [
+          12012,
+          "t",
+          "원천 Empty weight"
+        ],
+        "power": [
+          19198,
+          "hp",
+          "4기관 합계 · hp 종류 미명시, kW 환산하지 않음"
+        ],
+        "propulsion": [
+          "4 × KHD RBV 8M540",
+          "text",
+          "원천 기관 구성"
+        ],
+        "published_speed": [
+          16,
+          "kn",
+          "최대 속력 · 시험 조건 미명시"
+        ]
+      },
+      "note": "월간 연료 약 900 t는 속력별 연료 곡선이 아니므로 성능 모델로 사용하지 않음"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "spartacus",
+    "name": "Spartacus",
+    "type": "자항 준설선",
+    "style": "dredger",
+    "lengthM": 164,
+    "beamM": 34,
+    "designDraftM": 7,
+    "maxSpeedKn": 12,
+    "accelSeconds": 90.2,
+    "turnSeconds": 13.120000000000001,
+    "sourceUrl": "https://www.deme-group.com/technologies/spartacus",
+    "color": "#87a052",
+    "sourceTitle": "DEME · 기술 제원",
+    "facts": {
+      "lengthDefinition": "LOA",
+      "extra": {
+        "draft": [
+          7,
+          "m",
+          "최대 흘수 · 최소 6.4 m"
+        ],
+        "power": [
+          44180,
+          "kW",
+          "전체 설치 출력 · 추진축 출력과 다름"
+        ]
+      }
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "asd",
+    "name": "Damen ASD Tug 2813",
+    "type": "항만 예인선",
+    "style": "tug",
+    "lengthM": 27.59,
+    "beamM": 12.93,
+    "designDraftM": 6.15,
+    "maxSpeedKn": 12.7,
+    "accelSeconds": 15.174500000000002,
+    "turnSeconds": 5,
+    "sourceUrl": "https://www.damen.com/vessels/tugs/asd-tugs/asd-tug-2813",
+    "color": "#dfad55",
+    "sourceTitle": "Damen · 실제 건조 시리즈 설계 제원",
+    "facts": {
+      "kind": "series",
+      "lengthDefinition": "LOA",
+      "verification": "primary_index",
+      "extra": {
+        "draft": [
+          6.15,
+          "m",
+          "선미 흘수 · 특정 적재 조건 미명시"
+        ],
+        "published_speed": [
+          12.7,
+          "kn",
+          "시리즈 안내 속력 · 실선 조건 미명시"
+        ]
+      },
+      "note": "개별 선박이 아닌 건조 시리즈; 옵션별 성능이 달라 특정 IMO를 부여하지 않음"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "fcs",
+    "name": "Damen FCS 2710",
+    "type": "해상 작업자 이송선",
+    "style": "catamaran",
+    "lengthM": 26.8,
+    "beamM": 10.5,
+    "designDraftM": 2.3,
+    "maxSpeedKn": 25,
+    "accelSeconds": 14.740000000000002,
+    "turnSeconds": 5,
+    "sourceUrl": "https://www.damen.com/vessels/offshore/crew-transfer-vessels/fast-crew-supplier-2710",
+    "color": "#629ac2",
+    "sourceTitle": "Damen · 실제 건조 시리즈 설계 제원",
+    "facts": {
+      "kind": "series",
+      "lengthDefinition": "LOA",
+      "extra": {
+        "draft": [
+          2.3,
+          "m",
+          "최대 흘수 · 설계 시리즈"
+        ],
+        "deadweight": [
+          30,
+          "t",
+          "원천 total deadweight"
+        ],
+        "published_speed": [
+          25,
+          "kn",
+          "최대 설계 속력 · up to"
+        ],
+        "propulsion": [
+          "Diesel / Hybrid 옵션",
+          "text",
+          "상품 선택지 · 특정 실선 추진 구성 아님"
+        ]
+      },
+      "note": "시리즈 구성 옵션과 실제 건조선의 성능은 구분"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  },
+  {
+    "id": "patrol",
+    "name": "Damen Stan Patrol 4207",
+    "type": "연안 순찰선",
+    "style": "patrol",
+    "lengthM": 42.8,
+    "beamM": 7.1,
+    "designDraftM": 2.5,
+    "maxSpeedKn": 26.5,
+    "accelSeconds": 23.54,
+    "turnSeconds": 5,
+    "sourceUrl": "https://www.damen.com/vessels/defence-and-security/stan-patrol-vessels/stan-patrol-4207",
+    "color": "#8d9ead",
+    "sourceTitle": "Damen · 실제 건조 시리즈 설계 제원",
+    "facts": {
+      "kind": "series",
+      "lengthDefinition": "LOA",
+      "verification": "primary_index",
+      "extra": {
+        "draft": [
+          2.5,
+          "m",
+          "최대 설계 흘수"
+        ],
+        "published_speed": [
+          26.5,
+          "kn",
+          "최대 설계 속력 · up to"
+        ],
+        "propeller": [
+          "2 × controllable pitch propellers",
+          "text",
+          "시리즈 추진기 구성"
+        ]
+      },
+      "note": "원천 설계 시리즈이며 개별 실선 식별자는 미확보"
+    },
+    "handlingStatus": "illustrative_not_sea_trial_calibrated"
+  }
+]

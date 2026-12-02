@@ -1,0 +1,195 @@
+{
+  "schemaVersion": "poseidon-geostrophic-pack/1",
+  "receipt": {
+    "schemaVersion": "poseidon-geostrophic-receipt/1",
+    "capturedAt": "2026-10-15T06:38:32.296Z",
+    "source": "NOAA/AOML miamicurrents",
+    "kind": "geostrophic-analysis",
+    "forecast": false,
+    "issuedAt": null,
+    "validStart": "2026-09-30T00:00:00Z",
+    "validEnd": "2026-10-13T00:00:00Z",
+    "routeSha256": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+    "routeId": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+    "metadata": {
+      "file": "metadata.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/info/miamicurrents/index.json",
+      "sha256": "429e62e40863ea48b56e655debb6268dceebf0bd8b12152eb145ef97cb65a45f",
+      "receivedAt": null,
+      "receiptNote": "Metadata retrieved before capture script during source selection; precise receipt time was not recorded. This is not publication time."
+    },
+    "points": [
+      {
+        "index": 0,
+        "requested": {
+          "lat": 35.09175,
+          "lon": 129.037
+        },
+        "file": "point-0.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(35.09175)%5D%5B(129.037)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(35.09175)%5D%5B(129.037)%5D",
+        "receivedAt": "2026-10-15T06:38:27.203Z",
+        "sha256": "d34e5bf0a36587b800ddff82e02e1f03cd52db8605c13ca796b75f28d8c0cd5e",
+        "bytes": 1060,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:26 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:26 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 6,
+        "requested": {
+          "lat": 32.442,
+          "lon": 124.751
+        },
+        "file": "point-1.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(32.442)%5D%5B(124.751)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(32.442)%5D%5B(124.751)%5D",
+        "receivedAt": "2026-10-15T06:38:27.886Z",
+        "sha256": "94cdd65239e3f58b2d04e39947559c833e58c011d76380654a757e2b52e146ae",
+        "bytes": 1116,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:27 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:27 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 11,
+        "requested": {
+          "lat": 29.8435,
+          "lon": 123.09075
+        },
+        "file": "point-2.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(29.8435)%5D%5B(123.09075)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(29.8435)%5D%5B(123.09075)%5D",
+        "receivedAt": "2026-10-15T06:38:28.626Z",
+        "sha256": "506960819b6074346a6c1b04ddc7ce76bc36cb94dc2ed8b641ed8921b42f89e2",
+        "bytes": 1180,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:28 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:28 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 17,
+        "requested": {
+          "lat": 25.842,
+          "lon": 120.29175
+        },
+        "file": "point-3.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(25.842)%5D%5B(120.29175)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(25.842)%5D%5B(120.29175)%5D",
+        "receivedAt": "2026-10-15T06:38:29.445Z",
+        "sha256": "e5b458b911a8be60bd65d3269424de532f63d77258ba096832cbb547be65f839",
+        "bytes": 1163,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:28 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:28 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 22,
+        "requested": {
+          "lat": 24.27775,
+          "lon": 118.488
+        },
+        "file": "point-4.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(24.27775)%5D%5B(118.488)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(24.27775)%5D%5B(118.488)%5D",
+        "receivedAt": "2026-10-15T06:38:30.122Z",
+        "sha256": "c416ec6d1cbc5b5b45a392a3bd77b537437e648ca895ed01c30497020e0bfd1c",
+        "bytes": 1143,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:29 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:29 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 28,
+        "requested": {
+          "lat": 16.9535,
+          "lon": 112.047
+        },
+        "file": "point-5.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(16.9535)%5D%5B(112.047)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(16.9535)%5D%5B(112.047)%5D",
+        "receivedAt": "2026-10-15T06:38:31.018Z",
+        "sha256": "50781c65931ca694caae3c8dd503de97e29b60b7f9956277fca30b998cf28451",
+        "bytes": 1186,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:30 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:30 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 33,
+        "requested": {
+          "lat": 5.7275,
+          "lon": 106.46875
+        },
+        "file": "point-6.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(5.7275)%5D%5B(106.46875)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(5.7275)%5D%5B(106.46875)%5D",
+        "receivedAt": "2026-10-15T06:38:31.633Z",
+        "sha256": "ed303e1421afebb043766c73a783ea216d63db50feb65787a2661653d54c3106",
+        "bytes": 1142,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:31 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:31 GMT",
+          "etag": null
+        }
+      },
+      {
+        "index": 39,
+        "requested": {
+          "lat": 1.26225,
+          "lon": 103.85325
+        },
+        "file": "point-7.json",
+        "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(1.26225)%5D%5B(103.85325)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(1.26225)%5D%5B(103.85325)%5D",
+        "receivedAt": "2026-10-15T06:38:32.290Z",
+        "sha256": "93783205a659f5867b782f3c771117eb70b679f70ff5e41c188fdb9c3b9c1439",
+        "bytes": 1120,
+        "http": {
+          "status": 200,
+          "date": "Thu, 15 Oct 2026 06:38:31 GMT",
+          "lastModified": "Thu, 15 Oct 2026 06:38:31 GMT",
+          "etag": null
+        }
+      }
+    ]
+  },
+  "metadataText": "{\n  \"table\": {\n    \"columnNames\": [\"Row Type\", \"Variable Name\", \"Attribute Name\", \"Data Type\", \"Value\"],\n    \"columnTypes\": [\"String\", \"String\", \"String\", \"String\", \"String\"],\n    \"rows\": [\n      [\"attribute\", \"NC_GLOBAL\", \"cdm_data_type\", \"String\", \"Grid\"],\n      [\"attribute\", \"NC_GLOBAL\", \"cols\", \"short\", \"1800\"],\n      [\"attribute\", \"NC_GLOBAL\", \"contact\", \"String\", \"Joaquin.Trinanes@noaa.gov\"],\n      [\"attribute\", \"NC_GLOBAL\", \"Conventions\", \"String\", \"COARDS, CF-1.0, Unidata Dataset Discovery v1.0\"],\n      [\"attribute\", \"NC_GLOBAL\", \"data_source\", \"String\", \"Altimeter data, CLimatologies\"],\n      [\"attribute\", \"NC_GLOBAL\", \"Easternmost_Easting\", \"double\", \"179.9\"],\n      [\"attribute\", \"NC_GLOBAL\", \"easternmost_longitude\", \"float\", \"179.9\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lat_max\", \"double\", \"64.7\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lat_min\", \"double\", \"-64.7\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lat_resolution\", \"double\", \"0.2\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lat_units\", \"String\", \"degrees_north\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lon_max\", \"double\", \"179.9\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lon_min\", \"double\", \"-179.9\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lon_resolution\", \"double\", \"0.2\"],\n      [\"attribute\", \"NC_GLOBAL\", \"geospatial_lon_units\", \"String\", \"degrees_east\"],\n      [\"attribute\", \"NC_GLOBAL\", \"infoUrl\", \"String\", \"https://www.aoml.noaa.gov/phod/dataphod/work/trinanes/INTERFACE/index.html\"],\n      [\"attribute\", \"NC_GLOBAL\", \"institution\", \"String\", \"CoastWatch Caribb-NOAA AOML\"],\n      [\"attribute\", \"NC_GLOBAL\", \"license\", \"String\", \"The data may be used and redistributed for free but is not intended\\nfor legal use, since it may contain inaccuracies. Neither the data\\nContributor, ERD, NOAA, nor the United States Government, nor any\\nof their employees or contractors, makes any warranty, express or\\nimplied, including warranties of merchantability and fitness for a\\nparticular purpose, or assumes any legal liability for the accuracy,\\ncompleteness, or usefulness, of this information.\"],\n      [\"attribute\", \"NC_GLOBAL\", \"nco_openmp_thread_number\", \"int\", \"1\"],\n      [\"attribute\", \"NC_GLOBAL\", \"node_offset\", \"int\", \"0\"],\n      [\"attribute\", \"NC_GLOBAL\", \"northernmost_latitude\", \"float\", \"69.7\"],\n      [\"attribute\", \"NC_GLOBAL\", \"Northernmost_Northing\", \"double\", \"64.7\"],\n      [\"attribute\", \"NC_GLOBAL\", \"origin\", \"String\", \"CoastWatch, NOAA/AOML\"],\n      [\"attribute\", \"NC_GLOBAL\", \"projection\", \"String\", \"geographic\"],\n      [\"attribute\", \"NC_GLOBAL\", \"projection_type\", \"String\", \"mapped\"],\n      [\"attribute\", \"NC_GLOBAL\", \"references\", \"String\", \"https://www.aoml.noaa.gov/phod/dataphod/work/trinanes/INTERFACE/index.html\"],\n      [\"attribute\", \"NC_GLOBAL\", \"rows\", \"short\", \"648\"],\n      [\"attribute\", \"NC_GLOBAL\", \"sourceUrl\", \"String\", \"https://cwcgom.aoml.noaa.gov/thredds/dodsC/OCEAN_GEOSTROPHIC_CURRENTS/CURRENTS.nc\"],\n      [\"attribute\", \"NC_GLOBAL\", \"southernmost_latitude\", \"float\", \"-69.7\"],\n      [\"attribute\", \"NC_GLOBAL\", \"Southernmost_Northing\", \"double\", \"-64.7\"],\n      [\"attribute\", \"NC_GLOBAL\", \"standard_name_vocabulary\", \"String\", \"CF-1.0\"],\n      [\"attribute\", \"NC_GLOBAL\", \"summary\", \"String\", \"Near Real Time Geostrophic Currents\"],\n      [\"attribute\", \"NC_GLOBAL\", \"temporal_extent\", \"double\", \"86400.0\"],\n      [\"attribute\", \"NC_GLOBAL\", \"temporal_extent_unit\", \"String\", \"seconds\"],\n      [\"attribute\", \"NC_GLOBAL\", \"time_coverage_end\", \"String\", \"2026-10-13T00:00:00Z\"],\n      [\"attribute\", \"NC_GLOBAL\", \"time_coverage_start\", \"String\", \"2016-07-01T00:00:00Z\"],\n      [\"attribute\", \"NC_GLOBAL\", \"title\", \"String\", \"Near Real Time Geostrophic Currents\"],\n      [\"attribute\", \"NC_GLOBAL\", \"Westernmost_Easting\", \"double\", \"-179.9\"],\n      [\"attribute\", \"NC_GLOBAL\", \"westernmost_longitude\", \"float\", \"-179.9\"],\n      [\"dimension\", \"time\", \"\", \"double\", \"nValues=3757, evenlySpaced=true, averageSpacing=1 day\"],\n      [\"attribute\", \"time\", \"_CoordinateAxisType\", \"String\", \"Time\"],\n      [\"attribute\", \"time\", \"actual_range\", \"double\", \"1.4673312E9, 1.7918496E9\"],\n      [\"attribute\", \"time\", \"axis\", \"String\", \"T\"],\n      [\"attribute\", \"time\", \"ioos_category\", \"String\", \"Time\"],\n      [\"attribute\", \"time\", \"long_name\", \"String\", \"Time\"],\n      [\"attribute\", \"time\", \"standard_name\", \"String\", \"time\"],\n      [\"attribute\", \"time\", \"time_origin\", \"String\", \"01-JAN-1970 00:00:00\"],\n      [\"attribute\", \"time\", \"units\", \"String\", \"seconds since 1970-01-01T00:00:00Z\"],\n      [\"dimension\", \"latitude\", \"\", \"float\", \"nValues=648, evenlySpaced=true, averageSpacing=0.2\"],\n      [\"attribute\", \"latitude\", \"_CoordinateAxisType\", \"String\", \"Lat\"],\n      [\"attribute\", \"latitude\", \"actual_range\", \"float\", \"-64.7, 64.7\"],\n      [\"attribute\", \"latitude\", \"axis\", \"String\", \"Y\"],\n      [\"attribute\", \"latitude\", \"ioos_category\", \"String\", \"Location\"],\n      [\"attribute\", \"latitude\", \"long_name\", \"String\", \"Latitude\"],\n      [\"attribute\", \"latitude\", \"standard_name\", \"String\", \"latitude\"],\n      [\"attribute\", \"latitude\", \"units\", \"String\", \"degrees_north\"],\n      [\"dimension\", \"longitude\", \"\", \"float\", \"nValues=1800, evenlySpaced=true, averageSpacing=0.2\"],\n      [\"attribute\", \"longitude\", \"_CoordinateAxisType\", \"String\", \"Lon\"],\n      [\"attribute\", \"longitude\", \"actual_range\", \"float\", \"-179.9, 179.9\"],\n      [\"attribute\", \"longitude\", \"axis\", \"String\", \"X\"],\n      [\"attribute\", \"longitude\", \"ioos_category\", \"String\", \"Location\"],\n      [\"attribute\", \"longitude\", \"long_name\", \"String\", \"Longitude\"],\n      [\"attribute\", \"longitude\", \"standard_name\", \"String\", \"longitude\"],\n      [\"attribute\", \"longitude\", \"units\", \"String\", \"degrees_east\"],\n      [\"variable\", \"u_current\", \"\", \"float\", \"time, latitude, longitude\"],\n      [\"attribute\", \"u_current\", \"_FillValue\", \"float\", \"NaN\"],\n      [\"attribute\", \"u_current\", \"actual_range\", \"float\", \"-2.4461, 2.4058\"],\n      [\"attribute\", \"u_current\", \"colorBarMaximum\", \"double\", \"0.4\"],\n      [\"attribute\", \"u_current\", \"colorBarMinimum\", \"double\", \"-0.4\"],\n      [\"attribute\", \"u_current\", \"coordsys\", \"String\", \"geographic\"],\n      [\"attribute\", \"u_current\", \"ioos_category\", \"String\", \"Currents\"],\n      [\"attribute\", \"u_current\", \"long_name\", \"String\", \"Eastward Sea Water Velocity\"],\n      [\"attribute\", \"u_current\", \"standard_name\", \"String\", \"eastward_sea_water_velocity\"],\n      [\"attribute\", \"u_current\", \"units\", \"String\", \"m/s\"],\n      [\"attribute\", \"u_current\", \"variable_info\", \"String\", \"Eastward Sea Water Velocity\"],\n      [\"variable\", \"v_current\", \"\", \"float\", \"time, latitude, longitude\"],\n      [\"attribute\", \"v_current\", \"_FillValue\", \"float\", \"NaN\"],\n      [\"attribute\", \"v_current\", \"actual_range\", \"float\", \"-2.4977, 2.4727\"],\n      [\"attribute\", \"v_current\", \"colorBarMaximum\", \"double\", \"0.4\"],\n      [\"attribute\", \"v_current\", \"colorBarMinimum\", \"double\", \"-0.4\"],\n      [\"attribute\", \"v_current\", \"coordsys\", \"String\", \"geographic\"],\n      [\"attribute\", \"v_current\", \"ioos_category\", \"String\", \"Currents\"],\n      [\"attribute\", \"v_current\", \"long_name\", \"String\", \"Northward Sea Water Velocity\"],\n      [\"attribute\", \"v_current\", \"standard_name\", \"String\", \"northward_sea_water_velocity\"],\n      [\"attribute\", \"v_current\", \"units\", \"String\", \"m/s\"],\n      [\"attribute\", \"v_current\", \"variable_info\", \"String\", \"Northward Sea Water Velocity\"]\n    ]\n  }\n}\n",
+  "points": [
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-01T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-02T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-03T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-04T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-05T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-06T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-07T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-08T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-09T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-10T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-11T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-12T00:00:00Z\", 35.1, 129.1, null, null],\n      [\"2026-10-13T00:00:00Z\", 35.1, 129.1, null, null]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 32.5, 124.7, 0.0225, -0.0506],\n      [\"2026-10-01T00:00:00Z\", 32.5, 124.7, 0.0011999999, -0.0123000005],\n      [\"2026-10-02T00:00:00Z\", 32.5, 124.7, 0, -0.012999999],\n      [\"2026-10-03T00:00:00Z\", 32.5, 124.7, 0, -0.0107],\n      [\"2026-10-04T00:00:00Z\", 32.5, 124.7, 0.0315, 0.0318],\n      [\"2026-10-05T00:00:00Z\", 32.5, 124.7, 0.0349, 0.0379],\n      [\"2026-10-06T00:00:00Z\", 32.5, 124.7, 0.0346, 0.0301],\n      [\"2026-10-07T00:00:00Z\", 32.5, 124.7, 0.0355, 0.0403],\n      [\"2026-10-08T00:00:00Z\", 32.5, 124.7, 0.0322, 0.0358],\n      [\"2026-10-09T00:00:00Z\", 32.5, 124.7, 0.033299997, 0.0343],\n      [\"2026-10-10T00:00:00Z\", 32.5, 124.7, 0.0341, 0.035],\n      [\"2026-10-11T00:00:00Z\", 32.5, 124.7, 0, 0.0349],\n      [\"2026-10-12T00:00:00Z\", 32.5, 124.7, 0, 0.0345],\n      [\"2026-10-13T00:00:00Z\", 32.5, 124.7, 0, 0.0342]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 29.9, 123.1, -0.013300001, -0.20629999],\n      [\"2026-10-01T00:00:00Z\", 29.9, 123.1, -0.1582, -0.2245],\n      [\"2026-10-02T00:00:00Z\", 29.9, 123.1, -0.1671, -0.20950001],\n      [\"2026-10-03T00:00:00Z\", 29.9, 123.1, -0.1685, -0.2243],\n      [\"2026-10-04T00:00:00Z\", 29.9, 123.1, -0.1713, -0.21790001],\n      [\"2026-10-05T00:00:00Z\", 29.9, 123.1, -0.1745, -0.2149],\n      [\"2026-10-06T00:00:00Z\", 29.9, 123.1, -0.18040001, -0.22620001],\n      [\"2026-10-07T00:00:00Z\", 29.9, 123.1, -0.1752, -0.2163],\n      [\"2026-10-08T00:00:00Z\", 29.9, 123.1, -0.1765, -0.219],\n      [\"2026-10-09T00:00:00Z\", 29.9, 123.1, -0.17709999, -0.2195],\n      [\"2026-10-10T00:00:00Z\", 29.9, 123.1, -0.088999994, -0.1565],\n      [\"2026-10-11T00:00:00Z\", 29.9, 123.1, -0.1912, -0.245],\n      [\"2026-10-12T00:00:00Z\", 29.9, 123.1, -0.1876, -0.23979999],\n      [\"2026-10-13T00:00:00Z\", 29.9, 123.1, -0.1907, -0.2399]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 25.9, 120.3, 0.2036, 0.0034],\n      [\"2026-10-01T00:00:00Z\", 25.9, 120.3, 0.21100001, 0.0058999998],\n      [\"2026-10-02T00:00:00Z\", 25.9, 120.3, 0.21110001, 0.016],\n      [\"2026-10-03T00:00:00Z\", 25.9, 120.3, 0.120900005, -0.121400006],\n      [\"2026-10-04T00:00:00Z\", 25.9, 120.3, 0.1251, -0.1102],\n      [\"2026-10-05T00:00:00Z\", 25.9, 120.3, 0.128, -0.1043],\n      [\"2026-10-06T00:00:00Z\", 25.9, 120.3, 0.112799995, -0.068],\n      [\"2026-10-07T00:00:00Z\", 25.9, 120.3, 0.1529, -0.17940001],\n      [\"2026-10-08T00:00:00Z\", 25.9, 120.3, 0.0694, -0.3139],\n      [\"2026-10-09T00:00:00Z\", 25.9, 120.3, 0.0292, -0.3456],\n      [\"2026-10-10T00:00:00Z\", 25.9, 120.3, 0.0058, -0.3714],\n      [\"2026-10-11T00:00:00Z\", 25.9, 120.3, 0.0111, -0.3653],\n      [\"2026-10-12T00:00:00Z\", 25.9, 120.3, 0.0117999995, -0.3773],\n      [\"2026-10-13T00:00:00Z\", 25.9, 120.3, 0.0147, -0.3777]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 24.3, 118.5, -0.01, -0.0036000002],\n      [\"2026-10-01T00:00:00Z\", 24.3, 118.5, -0.0058, -0.0011],\n      [\"2026-10-02T00:00:00Z\", 24.3, 118.5, -0.0044, -0.0361],\n      [\"2026-10-03T00:00:00Z\", 24.3, 118.5, -0.0021, -0.1362],\n      [\"2026-10-04T00:00:00Z\", 24.3, 118.5, 0, -0.1527],\n      [\"2026-10-05T00:00:00Z\", 24.3, 118.5, 0.09819999, -0.1296],\n      [\"2026-10-06T00:00:00Z\", 24.3, 118.5, 0.1368, -0.3664],\n      [\"2026-10-07T00:00:00Z\", 24.3, 118.5, 0.0348, -0.1295],\n      [\"2026-10-08T00:00:00Z\", 24.3, 118.5, 0.033099998, -0.1104],\n      [\"2026-10-09T00:00:00Z\", 24.3, 118.5, 0.0247, -0.104399994],\n      [\"2026-10-10T00:00:00Z\", 24.3, 118.5, 0.0154, 0.017],\n      [\"2026-10-11T00:00:00Z\", 24.3, 118.5, 0.0183, 0.0185],\n      [\"2026-10-12T00:00:00Z\", 24.3, 118.5, 0.0194, 0.0086],\n      [\"2026-10-13T00:00:00Z\", 24.3, 118.5, 0.0466, -0.1733]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 16.9, 112.1, -0.0719, -0.0678],\n      [\"2026-10-01T00:00:00Z\", 16.9, 112.1, -0.1084, -0.10479999],\n      [\"2026-10-02T00:00:00Z\", 16.9, 112.1, -0.16870001, 0.0191],\n      [\"2026-10-03T00:00:00Z\", 16.9, 112.1, -0.1673, 0.0099],\n      [\"2026-10-04T00:00:00Z\", 16.9, 112.1, -0.1574, 0.020399999],\n      [\"2026-10-05T00:00:00Z\", 16.9, 112.1, -0.108500004, -0.0271],\n      [\"2026-10-06T00:00:00Z\", 16.9, 112.1, -0.12060001, -0.048600003],\n      [\"2026-10-07T00:00:00Z\", 16.9, 112.1, -0.10520001, -0.0094],\n      [\"2026-10-08T00:00:00Z\", 16.9, 112.1, -0.104399994, -0.0041],\n      [\"2026-10-09T00:00:00Z\", 16.9, 112.1, -0.0687, 0.038],\n      [\"2026-10-10T00:00:00Z\", 16.9, 112.1, -0.0672, 0.0419],\n      [\"2026-10-11T00:00:00Z\", 16.9, 112.1, -0.0325, 0.048299998],\n      [\"2026-10-12T00:00:00Z\", 16.9, 112.1, -0.030199999, 0.081599995],\n      [\"2026-10-13T00:00:00Z\", 16.9, 112.1, -0.0076, 0.0744]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 5.7, 106.5, 0.2058, -0.0137],\n      [\"2026-10-01T00:00:00Z\", 5.7, 106.5, 0.11399999, -0.12149999],\n      [\"2026-10-02T00:00:00Z\", 5.7, 106.5, 0.0424, -0.2989],\n      [\"2026-10-03T00:00:00Z\", 5.7, 106.5, 0.0559, -0.35189998],\n      [\"2026-10-04T00:00:00Z\", 5.7, 106.5, 0.0052, 0.24110001],\n      [\"2026-10-05T00:00:00Z\", 5.7, 106.5, 0.0159, 0.2399],\n      [\"2026-10-06T00:00:00Z\", 5.7, 106.5, -0.0215, 0.2324],\n      [\"2026-10-07T00:00:00Z\", 5.7, 106.5, -0.040700004, 0.21190001],\n      [\"2026-10-08T00:00:00Z\", 5.7, 106.5, -0.1733, 0.0031],\n      [\"2026-10-09T00:00:00Z\", 5.7, 106.5, -0.1074, 0.0668],\n      [\"2026-10-10T00:00:00Z\", 5.7, 106.5, 0.0033000002, 0.0583],\n      [\"2026-10-11T00:00:00Z\", 5.7, 106.5, 0.0365, 0.066],\n      [\"2026-10-12T00:00:00Z\", 5.7, 106.5, 0.09, 0.22870001],\n      [\"2026-10-13T00:00:00Z\", 5.7, 106.5, 0.0926, 0.2322]\n    ]\n  }\n}\n"
+    },
+    {
+      "rawText": "{\n  \"table\": {\n    \"columnNames\": [\"time\", \"latitude\", \"longitude\", \"u_current\", \"v_current\"],\n    \"columnTypes\": [\"String\", \"float\", \"float\", \"float\", \"float\"],\n    \"columnUnits\": [\"UTC\", \"degrees_north\", \"degrees_east\", \"m/s\", \"m/s\"],\n    \"rows\": [\n      [\"2026-09-30T00:00:00Z\", 1.3, 103.9, -1.5666001, -1.5886],\n      [\"2026-10-01T00:00:00Z\", 1.3, 103.9, -1.4664999, -1.1565],\n      [\"2026-10-02T00:00:00Z\", 1.3, 103.9, -0.5721, 0],\n      [\"2026-10-03T00:00:00Z\", 1.3, 103.9, -0.549, 0],\n      [\"2026-10-04T00:00:00Z\", 1.3, 103.9, -0.5442, 0],\n      [\"2026-10-05T00:00:00Z\", 1.3, 103.9, -0.732, 0.53029996],\n      [\"2026-10-06T00:00:00Z\", 1.3, 103.9, -0.1184, 1.0742],\n      [\"2026-10-07T00:00:00Z\", 1.3, 103.9, -0.1303, 1.1316],\n      [\"2026-10-08T00:00:00Z\", 1.3, 103.9, -0.3342, 1.2444999],\n      [\"2026-10-09T00:00:00Z\", 1.3, 103.9, -0.3378, 1.238],\n      [\"2026-10-10T00:00:00Z\", 1.3, 103.9, -0.4725, 1.7430999],\n      [\"2026-10-11T00:00:00Z\", 1.3, 103.9, -0.1108, 1.8675],\n      [\"2026-10-12T00:00:00Z\", 1.3, 103.9, -0.1304, 0.56369996],\n      [\"2026-10-13T00:00:00Z\", 1.3, 103.9, -0.1333, 0.5658]\n    ]\n  }\n}\n"
+    }
+  ]
+}

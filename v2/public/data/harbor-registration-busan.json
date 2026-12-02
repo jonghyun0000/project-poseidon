@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "poseidon-harbor-registration/1",
+  "geometryPackId": "KRPUS-pilot",
+  "port": "busan",
+  "reviewedAt": "2026-10-14",
+  "sources": [
+    {
+      "id": "khoa-csv-20250805",
+      "title": "해양수산부 국립해양조사원_기본수준점_20250805",
+      "url": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000003593902&fileDetailSn=1&insertDataPrcus=N",
+      "edition": "파일명 기준 2025-08-05",
+      "checkedAt": "2026-10-14",
+      "sha256": "7b867ef8c4aefd2ca27dc81c6a67893cb5207ac66fbe60bc43eae94eedd0d351",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "khoa-busan-489-01",
+      "title": "부산항(부산중구) 기본수준점 성과표 489-01",
+      "url": "https://www.khoa.go.kr/oceangrid/gis/category/observe/observeSearch.do?type=EYS",
+      "edition": "바다누리 기본수준점 → 부산항(부산중구) 489-01 / 최종조사 2019-09-26",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "khoa-busan-tbm-map",
+      "title": "khoa-busan-tbm-map",
+      "url": "https://www.khoa.go.kr/oceangrid/gis/category/oi/selectTbmImage.do?obsCheck=map&id=477",
+      "edition": "페이지 기준일 미기재",
+      "checkedAt": "2026-10-14",
+      "sha256": "112a71ca4f389994fe5b3ebf3f7220b077f3f46343bc0f52e61b3f0a702d59ab",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "official-benchmark-notice-form",
+      "title": "국가해양기준점표지의 설치·이전에 관한 고시, 별지 제1호서식",
+      "url": "https://law.go.kr/flDownload.do?flNm=%5B%EB%B3%84%EC%A7%80+%EC%A0%9C1%ED%98%B8%EC%84%9C%EC%8B%9D%5D+%EA%B5%AD%EA%B0%80%ED%95%B4%EC%96%91%EA%B8%B0%EC%A4%80%EC%A0%90%ED%91%9C%EC%A7%80%EC%9D%98+%EC%84%A4%EC%B9%98%E3%86%8D%EC%9D%B4%EC%A0%84%EC%97%90+%EA%B4%80%ED%95%9C+%EA%B3%A0%EC%8B%9C%0A&flSeq=96139311",
+      "edition": "페이지 기준일 미기재",
+      "checkedAt": "2026-10-14",
+      "sha256": "fe52a310bc24d5a72ba0acdbd8753ad4bdda7ae797b7ed2a7d3bb133a6fd3081",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "bpa-gamman2-guide-20250724",
+      "title": "부산항 북항 감만부두(2번 선석) 운영사 선정 안내서(250724), 한국어",
+      "url": "https://busanpa.com/board/download.bpa?boardId=BBS_0000011&menuCd=DOM_000000102006001001&paging=ok&startPage=1&dataSid=33940&command=update&fileSid=38537",
+      "edition": "2025-07-24",
+      "checkedAt": "2026-10-14",
+      "sha256": "5a395ed03e31d9012376d67efc8c72a7559cbc19cfe84c6a88815b12369cc7d8",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "busan-mof-facilities",
+      "title": "부산 항만시설소개",
+      "url": "https://busan.mof.go.kr/ko/page.do?menuIdx=4635",
+      "edition": "페이지 기준일 미기재",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    }
+  ],
+  "controls": [
+    {
+      "id": "khoa:489-01:No.7",
+      "label": "KHOA 489-01 No.7",
+      "role": "tidal-benchmark",
+      "lat": 35.096722222222226,
+      "lon": 129.03416666666666,
+      "horizontalDatum": "WGS84",
+      "resolutionArcSeconds": 0.1,
+      "surveyedAt": "2019-09-26",
+      "sourceId": "khoa-csv-20250805",
+      "locator": "CSV 자료행 282",
+      "notes": [
+        "원 DMS 35-05-48.2 N / 129-02-03.0 E",
+        "2026년 현장 표지 존속·좌표 epoch/불확실도 미확인",
+        "MSL/DL 단위는 행에 직접 기재되지 않아 고시 서식(cm)·4점 차이·명시된 평균해면을 함께 대조한 해석. 원 숫자 CSV 162.8 / 227.7; HTML 162.8 / 227.7"
+      ],
+      "elevations": [
+        {
+          "datum": "MSL (489-01 원문)",
+          "valueM": 1.628,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "MSL상 행 / 고시 서식 표고(cm)"
+        },
+        {
+          "datum": "DL (489-01 원문)",
+          "valueM": 2.277,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "DL상 행 / No.08은 명확한 CSV 채택"
+        }
+      ]
+    },
+    {
+      "id": "khoa:489-01:No.8",
+      "label": "KHOA 489-01 No.8",
+      "role": "tidal-benchmark",
+      "lat": 35.096361111111115,
+      "lon": 129.03497222222222,
+      "horizontalDatum": "WGS84",
+      "resolutionArcSeconds": 0.1,
+      "surveyedAt": "2019-09-26",
+      "sourceId": "khoa-csv-20250805",
+      "locator": "CSV 자료행 283",
+      "notes": [
+        "원 DMS 35-05-46.9 N / 129-02-05.9 E",
+        "2026년 현장 표지 존속·좌표 epoch/불확실도 미확인",
+        "MSL/DL 단위는 행에 직접 기재되지 않아 고시 서식(cm)·4점 차이·명시된 평균해면을 함께 대조한 해석. 원 숫자 CSV 236.1 / 301; HTML 236.1 / 301..0"
+      ],
+      "elevations": [
+        {
+          "datum": "MSL (489-01 원문)",
+          "valueM": 2.361,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "MSL상 행 / 고시 서식 표고(cm)"
+        },
+        {
+          "datum": "DL (489-01 원문)",
+          "valueM": 3.01,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "DL상 행 / No.08은 명확한 CSV 채택"
+        }
+      ]
+    },
+    {
+      "id": "khoa:489-01:No.9",
+      "label": "KHOA 489-01 No.9",
+      "role": "tidal-benchmark",
+      "lat": 35.09663888888889,
+      "lon": 129.03530555555557,
+      "horizontalDatum": "WGS84",
+      "resolutionArcSeconds": 0.1,
+      "surveyedAt": "2019-09-26",
+      "sourceId": "khoa-csv-20250805",
+      "locator": "CSV 자료행 284",
+      "notes": [
+        "원 DMS 35-05-47.9 N / 129-02-07.1 E",
+        "2026년 현장 표지 존속·좌표 epoch/불확실도 미확인",
+        "MSL/DL 단위는 행에 직접 기재되지 않아 고시 서식(cm)·4점 차이·명시된 평균해면을 함께 대조한 해석. 원 숫자 CSV 205.5 / 270.4; HTML 205.5 / 270.4"
+      ],
+      "elevations": [
+        {
+          "datum": "MSL (489-01 원문)",
+          "valueM": 2.055,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "MSL상 행 / 고시 서식 표고(cm)"
+        },
+        {
+          "datum": "DL (489-01 원문)",
+          "valueM": 2.704,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "DL상 행 / No.08은 명확한 CSV 채택"
+        }
+      ]
+    },
+    {
+      "id": "khoa:489-01:TGBM",
+      "label": "KHOA 489-01 TGBM",
+      "role": "tidal-benchmark",
+      "lat": 35.10238888888889,
+      "lon": 129.03275000000002,
+      "horizontalDatum": "WGS84",
+      "resolutionArcSeconds": 0.1,
+      "surveyedAt": "2019-09-26",
+      "sourceId": "khoa-csv-20250805",
+      "locator": "CSV 자료행 285",
+      "notes": [
+        "원 DMS 35-06-08.6 N / 129-01-57.9 E",
+        "2026년 현장 표지 존속·좌표 epoch/불확실도 미확인",
+        "MSL/DL 단위는 행에 직접 기재되지 않아 고시 서식(cm)·4점 차이·명시된 평균해면을 함께 대조한 해석. 원 숫자 CSV 1323.5 / 1388.4; HTML 1323.5 / 1388.4"
+      ],
+      "elevations": [
+        {
+          "datum": "MSL (489-01 원문)",
+          "valueM": 13.235,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "MSL상 행 / 고시 서식 표고(cm)"
+        },
+        {
+          "datum": "DL (489-01 원문)",
+          "valueM": 13.884,
+          "unitEvidence": "source-form-inference",
+          "missingReason": null,
+          "sourceId": "khoa-csv-20250805",
+          "locator": "DL상 행 / No.08은 명확한 CSV 채택"
+        }
+      ]
+    }
+  ],
+  "datumRelations": [
+    {
+      "id": "489-01-imsl",
+      "fromDatum": "LMSL",
+      "toDatum": "IMSL",
+      "offsetM": -0.1465,
+      "scope": "489-01 성과표 관계 · 기준 TGBM/참조 U부산15",
+      "controlIds": [
+        "khoa:489-01:TGBM"
+      ],
+      "sourceId": "khoa-busan-489-01",
+      "locator": "IMSL(BM)과의 관계",
+      "missingReason": null,
+      "notes": [
+        "약어 전체 정의·변환 결정시점·불확실도·U부산15 성과는 미확보. 항만 전역/안벽/타원체고 변환 아님."
+      ]
+    },
+    {
+      "id": "489-01-msl-dl",
+      "fromDatum": "MSL (489-01 원문)",
+      "toDatum": "DL (489-01 원문)",
+      "offsetM": 0.649,
+      "scope": "네 기준점 원 수치 차이와 평균해면(관측기간 1974-01-01~1975-01-05) 대조",
+      "controlIds": [
+        "khoa:489-01:No.7",
+        "khoa:489-01:No.8",
+        "khoa:489-01:No.9",
+        "khoa:489-01:TGBM"
+      ],
+      "sourceId": "khoa-busan-489-01",
+      "locator": "비조화상수 평균해면 및 4점 DL−MSL",
+      "missingReason": null,
+      "notes": [
+        "0.649m는 위 단위 해석을 전제로 한 지역 관계 참고. 현재 조위·안벽까지 수준 연결 아님."
+      ]
+    }
+  ],
+  "berthAlignment": {
+    "status": "not-established",
+    "scope": "북항 감만·신선대",
+    "missing": [
+      "현행 선석 끝점·중심점의 확정 WGS84 좌표 미확보",
+      "공식 안벽/건물 높이와 489-01의 수준 연결 미확보",
+      "BPA 수심표 datum·시점과 기준점 연결 미확인"
+    ]
+  },
+  "unresolvedPlans": [
+    {
+      "id": "gamman-plan-candidate",
+      "label": "BPA 감만 GENERAL PLAN 판독 후보",
+      "sourceId": "bpa-gamman2-guide-20250724",
+      "locator": "embedded GENERAL PLAN BIN0005.jpg",
+      "crs": null,
+      "unit": null,
+      "currentApproval": null,
+      "readings": [
+        "남서 후보: N 178,285.401 / E 206,779.268",
+        "남동 후보: N 178,285.401 / E 208,179.268",
+        "북서 후보: N 178,883.401 / E 206,779.268"
+      ],
+      "notes": [
+        "그림에 인쇄된 숫자의 판독 후보이며 픽셀 측량이 아님. EPSG/타원체/원점/단위 추정으로 변환하지 않음.",
+        "오른쪽 중첩 표제란 VOID가 왼쪽 도면 전체에 적용되는지는 미확인. 승인·정정·준공 이력 미확보."
+      ]
+    }
+  ],
+  "limitations": [
+    "네 기준점 모두 현재 OSM 조회창/형상 범위 밖. 최근접 저장 정점까지 약3.7–3.9km이며 선석 위치 오차나 수준 연결이 아니다.",
+    "공식 현재 페이지의 일부 메타 다른 지역명/2014수정일은 부산 최종조사일로 채택하지 않았다.",
+    "원형·축척·선석·높이·표시 수면·항로를 변경하지 않았다. 최신 현장자료 부재와 변환관계 해석을 결측/참고로 유지한다."
+  ]
+}

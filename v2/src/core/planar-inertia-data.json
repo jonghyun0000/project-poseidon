@@ -1,0 +1,8 @@
+{
+ "schemaVersion":"poseidon-planar-inertia-source/1",
+ "dynamics":{"author":"Thor I. Fossen","url":"https://www.fossen.biz/html/marineCraftModel.html","scope":"Independent planar specialization of rigid-body/added-mass matrices, skew Coriolis and NED kinematics. All remaining non-inertial forces are explicit input scenarios, not predicted hydrodynamics."},
+ "particulars":{"doi":"10.1016/j.apor.2025.104779","authors":["Youjun Yang","Ould el Moctar"],"year":2025,"locations":"Table1/4","licence":"CC BY4.0","lengthM":105,"massKg":2478451,"xCgM":0.887,"yawRadiusM":24.526,"yawRadiusReference":"CG is an explicit user scenario assumption; not confirmed trial inertia-reference reproduction."},
+ "accelerationDerivativesPrime":{"Xudot":-0.000123,"Yvdot":-0.003117,"Yrdot":-0.000042,"Nvdot":-0.000042,"Nrdot":-0.000193},
+ "addedMassConversion":{"Xudot":"0.5*rho*L^3","Yvdot":"0.5*rho*L^3","Yrdot":"0.5*rho*L^4","Nvdot":"0.5*rho*L^4","Nrdot":"0.5*rho*L^5"},
+ "limits":{"fullHydrodynamicModel":false,"physicalValidationAccepted":false,"appliedToVoyageVessels":false,"shaftTransient":false,"printedPropellerMomentUnitUnresolved":true,"highOrderZeroSpeedNormalizationUnresolved":true}
+}

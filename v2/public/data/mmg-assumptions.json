@@ -1,0 +1,189 @@
+{
+  "schemaVersion": "poseidon-mmg-assumptions/1",
+  "reviewDateKst": "2026-10-15",
+  "sources": [
+    {
+      "id": "mmg2015",
+      "url": "https://doi.org/10.1007/s00773-014-0293-y",
+      "locator": "2015 §5.1 / Table5, printed48-50; PDF12-14",
+      "sha256": "d5835e9abac2047eda3440ba650101f6a5760d88e6cfed9bb3af5ba011086b42",
+      "bytes": 940142,
+      "rights": "CC BY 4.0; new equation implementation credited"
+    },
+    {
+      "id": "ou2014",
+      "url": "https://doi.org/10.18910/50514",
+      "locator": "Win 2014 dissertation, printed86-90, PDF91-95; model scale1:100; measured plane X=.98 (AP=1)",
+      "sha256": "b2925376540ec0d67bdd10c73ee08d540ed722618d3b42ab3bb3add662dbc9ad",
+      "bytes": 8079863,
+      "rights": "University repository access; no redistribution licence established; originals excluded"
+    },
+    {
+      "id": "chalmers2013",
+      "url": "https://doi.org/10.3233/ISP-130101",
+      "locator": "Zou/Larsson 2013, §2 scale1:75, printed336 PDF28 x/Lpp=-.4825",
+      "sha256": "6ba5ac48d3c810f85303d9c9b0f0391cf13787cc37a327fdede97ec801d3c52e",
+      "bytes": 2280779,
+      "rights": "All rights reserved; facts only, original excluded"
+    },
+    {
+      "id": "dogrul2020",
+      "url": "https://doi.org/10.1016/j.oceaneng.2020.107428",
+      "locator": "Dogrul/Song/Demirel accepted manuscript PDF7 Table1-2, PDF13 Table7 and Eqs12-13, PDF14 Eq15, PDF26 Tables8-9",
+      "sha256": "2d480a154cee8c42f880aec1fdac84ce37453794ffd963aff3e7e62969e84317",
+      "bytes": 2615717,
+      "rights": "Accepted manuscript repository access; no redistribution licence established; original excluded"
+    },
+    {
+      "id": "nmri-geometry",
+      "url": "https://www.nmri.go.jp/archives/institutes/fluid_performance_evaluation/cfd_rd/cfdws05/gothenburg2000/KVLCC/kvlcc_g%26c.htm",
+      "locator": "Model geometry and conditions L5.5172/S8.0838/V1.047/Re4.6e6/Fr0",
+      "sha256": "8d446439fc3f387e70f1ffe2e40f35286af34fe82845cf2110fbb7038cb02f03",
+      "bytes": 3973,
+      "rights": "Archived NMRI official research page; no redistribution licence acquired; fact metadata only"
+    },
+    {
+      "id": "nmri-variables",
+      "url": "https://www.nmri.go.jp/archives/institutes/fluid_performance_evaluation/cfd_rd/cfdws05/gothenburg2000/KVLCC/kvlcc_variables.htm",
+      "locator": "Propeller plane x/L=+.4825; Conventions midship/waterplane; integral data None",
+      "sha256": "c872394a0f3665ce22be9c5bb5bb8ae9731dd52166bebd52aee0b541ababbd6d",
+      "bytes": 21515,
+      "rights": "Archived NMRI official research page; no redistribution licence acquired; fact metadata only"
+    }
+  ],
+  "resistance": {
+    "baseline": {
+      "R0": 0.022,
+      "scope": "L3 captive coefficient from2015 Table2, used as constant L7 approximation"
+    },
+    "crossScale": {
+      "sourceId": "dogrul2020",
+      "ctEfdReported": 0.00411,
+      "ctCfd": 0.004176,
+      "sourceScaleRatio": 58,
+      "fullScaleLengthM": 320,
+      "fullScaleDraftM": 20.8,
+      "fullScaleBareWettedAreaM2": 27194,
+      "normalization": "R0 = CT * S / (Lpp * draft), density and speed cancel; shape ratio used from published full-scale dimensions",
+      "scope": "EFD value as reproduced by Dogrul2020 citing Kim2001; not acquired raw EFD and not L7",
+      "automaticModelReplacement": false
+    },
+    "l7RecomputedR0": null,
+    "missingForExactL7": [
+      "original resistance speed curve at matching Froude numbers",
+      "Schoenherr/3D extrapolation form factor and residual components",
+      "water viscosity/temperature and exact model wetted surface/trim conditions"
+    ],
+    "schoenherrEquation": "0.242/sqrt(CF)=log10(Re*CF); friction only, not total resistance; Eq15 in Dogrul2020",
+    "frictionOnlySubstitutionAllowed": false,
+    "nmriGeometry": {
+      "sourceId": "nmri-geometry",
+      "modelLengthM": 5.5172,
+      "wettedSurfaceM2": 8.0838,
+      "modelSpeedMps": 1.047,
+      "reynolds": 4600000.0,
+      "froude": 0,
+      "totalCoefficient": null,
+      "scope": "Fr=0 archived comparison conditions; not the free-surface Table7 EFD resistance test or2015 L7"
+    }
+  },
+  "propellerPositions": [
+    {
+      "id": "baseline",
+      "raw": -0.5,
+      "frame": "midship, forward positive",
+      "modelXPOverL": -0.5,
+      "scope": "declared old assumption",
+      "confirmed2015L7": false
+    },
+    {
+      "id": "ou-position",
+      "raw": 0.98,
+      "frame": "FP=0, AP=1, aft positive",
+      "conversion": "xP/L=.5-X",
+      "modelXPOverL": -0.48,
+      "sourceId": "ou2014",
+      "scope": "OU1:100 measured plane; source-informed position sensitivity only",
+      "confirmed2015L7": false
+    },
+    {
+      "id": "chalmers-position",
+      "raw": -0.4825,
+      "frame": "printed negative-x plane; MMG forward-positive interpretation adopted for sensitivity, not independently certified axis registration",
+      "modelXPOverL": -0.4825,
+      "sourceId": "chalmers2013",
+      "scope": "1:75 confined-water CFD propeller plane; source-informed position sensitivity only",
+      "confirmed2015L7": false,
+      "frameAlignment": "interpretation, not validated L7 registration",
+      "corroboration": {
+        "sourceId": "nmri-variables",
+        "rawXPOverL": 0.4825,
+        "origin": "midship/undisturbed waterplane explicitly stated",
+        "axisInterpretation": "aft-positive interpretation of positive aft propeller plane; reverse sign for MMG forward-positive; no2015L7 registration",
+        "normalizationMagnitudeMatches": true
+      }
+    }
+  ],
+  "capabilities": {
+    "l7ResistanceValidated": false,
+    "l7PropellerPositionValidated": false,
+    "realVesselValidated": false
+  },
+  "accessNotes": [
+    "Web retrieval returned403; independent curl retrieval succeeded for full NMRI HTML. Original bytes/hash preserved; cached excerpt not the final control.",
+    "Other SIMMAN scale46.426/9.9rps and2020 propeller datasets not substituted for2015 L7."
+  ],
+  "originalsPublic": false,
+  "zigzag": {
+    "sourceId": "mmg2015",
+    "locator": "Table5, printed50/PDF14",
+    "comparisonValuesDeg": [
+      {
+        "initialRudderDeg": 10,
+        "calculation": [
+          5.2,
+          15.8
+        ],
+        "experiment": [
+          8.2,
+          21.9
+        ]
+      },
+      {
+        "initialRudderDeg": -10,
+        "calculation": [
+          7.6,
+          10.2
+        ],
+        "experiment": [
+          9.5,
+          15.0
+        ]
+      },
+      {
+        "initialRudderDeg": 20,
+        "calculation": [
+          10.9,
+          null
+        ],
+        "experiment": [
+          13.7,
+          null
+        ]
+      },
+      {
+        "initialRudderDeg": -20,
+        "calculation": [
+          14.5,
+          null
+        ],
+        "experiment": [
+          15.1,
+          null
+        ]
+      }
+    ],
+    "second20Reference": "not reported, null; computed second OSA is not a source fact",
+    "physicalAcceptance": "not established"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "poseidon-low-speed-hull-source/1",
+  "source": {
+    "title": "Unified Mathematical Model for Ocean and Harbour Manoeuvring",
+    "authors": [
+      "Yasuo Yoshimura",
+      "Ikao Nakao",
+      "Atsushi Ishibashi"
+    ],
+    "year": 2009,
+    "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/42969/",
+    "pdfSha256": "eb374476269ad11741e8e91a018c807cb662f901699e314f50e596fc6494553d",
+    "pdfPages": [
+      3,
+      4,
+      7
+    ],
+    "references": "Equations 7,9,10,12,13; Tables 1–2",
+    "rights": "Facts and independently written code only; original manuscript not redistributed."
+  },
+  "interpretation": {
+    "yawCrossFlow": "Use CrN from Eq7/12 and Eq10/13, rather than the CrY printed in the Eq9 yaw integral.",
+    "surgeResistance": "Table2 omits X0 ahead/astern; remain null. No fitted resistance.",
+    "units": "Density-divided dimensional forces: N/(kg/m3), moments N*m/(kg/m3).",
+    "coordinates": "Midship forward/starboard/clockwise; beta=atan2(-v,u).",
+    "validation": "Published CMT beta limit 180 degrees and rprime limits are coordinate extents only, not coverage or acceptance of every state; zero-translation yaw is analytic extension.",
+    "integration": "Two-point Gauss on each sign-consistent normalized hull interval; quadratic/cubic integrands."
+  },
+  "models": [
+    {
+      "id": "sr108",
+      "name": "SR108 컨테이너선",
+      "lengthM": 3,
+      "beamM": 0.435,
+      "draftM": 0.1629,
+      "maxPublishedRPrime": 0.8,
+      "coefficients": {
+        "surgeVr": 0.1031,
+        "swayV": -0.304,
+        "swayR": 0.0862,
+        "yawV": -0.0726,
+        "yawR": -0.0456,
+        "crossFlowDrag": 0.659,
+        "crossFlowSway": 2.59,
+        "crossFlowYaw": 1.124
+      },
+      "aheadResistance": null,
+      "asternResistance": null
+    },
+    {
+      "id": "esso-osaka",
+      "name": "Esso Osaka VLCC",
+      "lengthM": 4,
+      "beamM": 0.6523,
+      "draftM": 0.2682,
+      "maxPublishedRPrime": 1.6,
+      "coefficients": {
+        "surgeVr": 0.1795,
+        "swayV": -0.3777,
+        "swayR": 0.0576,
+        "yawV": -0.1429,
+        "yawR": -0.0562,
+        "crossFlowDrag": 0.879,
+        "crossFlowSway": 2.058,
+        "crossFlowYaw": 0.543
+      },
+      "aheadResistance": null,
+      "asternResistance": null
+    },
+    {
+      "id": "pcc",
+      "name": "PCC 자동차운반선",
+      "lengthM": 3,
+      "beamM": 0.5367,
+      "draftM": 0.1367,
+      "maxPublishedRPrime": 2,
+      "coefficients": {
+        "surgeVr": 0.1232,
+        "swayV": -0.2629,
+        "swayR": 0.0262,
+        "yawV": -0.0977,
+        "yawR": -0.0505,
+        "crossFlowDrag": 0.648,
+        "crossFlowSway": 1.735,
+        "crossFlowYaw": 1.309
+      },
+      "aheadResistance": null,
+      "asternResistance": null
+    },
+    {
+      "id": "research",
+      "name": "조사선",
+      "lengthM": 1.9828,
+      "beamM": 0.4138,
+      "draftM": 0.1517,
+      "maxPublishedRPrime": 2,
+      "coefficients": {
+        "surgeVr": 0.118,
+        "swayV": -0.4973,
+        "swayR": 0.0021,
+        "yawV": -0.1696,
+        "yawR": -0.0689,
+        "crossFlowDrag": 1.201,
+        "crossFlowSway": 1.355,
+        "crossFlowYaw": 0.858
+      },
+      "aheadResistance": null,
+      "asternResistance": null
+    }
+  ]
+}

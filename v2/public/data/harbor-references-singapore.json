@@ -1,0 +1,740 @@
+{
+  "schemaVersion": "poseidon-harbor-references/1",
+  "geometryPackId": "poseidon-pasir-panjang-5414613750e3",
+  "port": "singapore",
+  "reviewedAt": "2026-10-14T07:07:51Z",
+  "sources": [
+    {
+      "id": "mpa-spi-2026-10-09",
+      "title": "Singapore Port Information 2026, updated 09 Oct 2026",
+      "url": "https://file.go.gov.sg/spi2026oct09.pdf",
+      "edition": "2026-10-09",
+      "checkedAt": "2026-10-14",
+      "sha256": "a369aa43e583524fd2499e441b12307c243bef7b7f70875a75646cf1413b9869",
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "mpa-spi-2025-05-01",
+      "title": "Singapore Port Information 2025, updated 1 May 2025",
+      "url": "https://file.go.gov.sg/spi2025may1.pdf",
+      "edition": "2025-05-01",
+      "checkedAt": "2026-10-14",
+      "sha256": "2a532cd64487f678f83e978a9fd4d9509dddcdd80e96db6985aae831552177a0",
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "mpa-ppt-pilotage-2025-05-22",
+      "title": "Pasir Panjang Terminal pilotage guidelines",
+      "url": "https://www.mpa.gov.sg/api/media/1f2b1752-0971-407f-acd9-7e8eb6b68198",
+      "edition": "2025-05-22",
+      "checkedAt": "2026-10-14",
+      "sha256": "8528f34b6b0f3d3d9dbb75df8add989b40ae69f35d926b9c13b7ad8b970cbb6f",
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "mpa-snm-2025-02-nm18",
+      "title": "Singaporean Notices to Mariners 2/2025, NM 18/2025",
+      "url": "https://www.mpa.gov.sg/api/media/3f19d821-02e0-4822-8a56-e0f28ecb76f0/notmarifeb25c7b15abc-f2c4-4a57-bde0-8351d361ca68.pdf",
+      "edition": "2025-02-01",
+      "checkedAt": "2026-10-14",
+      "sha256": "dafd5b36d178f8a5d5fcdd743abcd542aeef4e7ca36236c7981664eb2dc51d1f",
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "psa-ppt1-3-bus-guide",
+      "title": "PSA Pasir Panjang Terminal 1–3 bus guide",
+      "url": "https://www.singaporepsa.com/wp-content/uploads/2025/12/Pasir-Panjang-Terminal-1-3.pdf",
+      "edition": "발행/개정일 미기재",
+      "checkedAt": "2026-10-14",
+      "sha256": "f4199cd39c54e67363216fac24fcc0e5e1b418ead53e8f96de95b1b4be9e58fd",
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "psa-ppt4-6-bus-guide",
+      "title": "PSA Pasir Panjang Terminal 4–6 bus guide",
+      "url": "https://www.singaporepsa.com/wp-content/uploads/2025/04/PPT-4-6.pdf",
+      "edition": "버스 운행 적용일2025-04-01 · 측량일 아님",
+      "checkedAt": "2026-10-14",
+      "sha256": "ea9dc07098f6a453bd44ffc275d76fcfb089b10cc0ce74689e08f90e6af610c5",
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    }
+  ],
+  "facts": [
+    {
+      "scopeLabel": "P01–P06",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P01–P06-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2020
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P01–P06",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P01–P06-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P01–P06",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P01–P06-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": {
+        "min": 5,
+        "max": 5
+      },
+      "datumRelation": "above",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P07–P11",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P07–P11-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2020
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P07–P11",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P07–P11-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P07–P11",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P07–P11-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P12–P14",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P12–P14-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 14.7,
+        "max": 14.8
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2011
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P12–P14",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P12–P14-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P12–P14",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P12–P14-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P15–P22",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P15–P22-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 16,
+        "max": 16.5
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2019,
+        2020
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P15–P22",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P15–P22-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 16,
+        "max": 16.3
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P15–P22",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P15–P22-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P23",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P23-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 15.9,
+        "max": 15.9
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2024
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P23",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P23-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 16.3,
+        "max": 16.3
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P23",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P23-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI 높이는 미기재. 과거 SNM의 +5m와 상충하여 보충하지 않음.",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P24–P26",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P24–P26-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 15.4,
+        "max": 16
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2020
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P24–P26",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P24–P26-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 15.2,
+        "max": 16
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P24–P26",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P24–P26-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P27",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P27-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 15.1,
+        "max": 18
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2015
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P27",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P27-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 15.2,
+        "max": 18
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P27",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P27-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P28–P34",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P28–P34-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 18,
+        "max": 18
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2014,
+        2015,
+        2017
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다."
+      ]
+    },
+    {
+      "scopeLabel": "P28–P34",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P28–P34-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 18,
+        "max": 18
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P28–P34",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P28–P34-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    },
+    {
+      "scopeLabel": "P35–P41",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P35–P41-alongside",
+      "quantity": "berth-depth",
+      "rangeM": {
+        "min": 18,
+        "max": 18
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [
+        2015
+      ],
+      "notes": [
+        "표 기재값의 범위이며 면적 수심/격자 수심 범위가 아닙니다.",
+        "일부 선석의 별표는 유지관리 수심입니다. 조사 수심과 구분합니다.",
+        "일부 구간은 조사연도가 기재되지 않았습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P35–P41",
+      "verticalDatum": "Chart Datum",
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P35–P41-approach",
+      "quantity": "approach-depth",
+      "rangeM": {
+        "min": 18,
+        "max": 18.6
+      },
+      "datumRelation": "below",
+      "missingReason": null,
+      "surveyYears": [],
+      "notes": [
+        "접근수로 공간 형상·조사일 미확보. Alongside 조사연도를 이 값에 사용하지 않습니다."
+      ]
+    },
+    {
+      "scopeLabel": "P35–P41",
+      "verticalDatum": null,
+      "surveyDate": null,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽(PDF92쪽) · 수심datum 인쇄82쪽",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "Pasir Panjang 이름·대표 위치만 대조. 해당 선석의 WGS84 끝점과 OSM 안벽은 미연결.",
+      "id": "ppt-P35–P41-deck",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "datumRelation": null,
+      "missingReason": "최신 SPI의 높이 열이 미기재(-).",
+      "surveyYears": [],
+      "notes": [
+        "안벽 상단 고도이며 건물 높이가 아닙니다. 조위/표시 수면 기준면과의 관계는 미확보입니다."
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "mpa-ppt-reference",
+      "label": "MPA Pasir Panjang 대표 위치",
+      "lat": 1.2866666666666666,
+      "lon": 103.76833333333333,
+      "role": "terminal-reference",
+      "resolutionArcMinutes": 0.1,
+      "sourceId": "mpa-spi-2026-10-09",
+      "locator": "SPI2026 인쇄91쪽 · WGS84 정의 인쇄1쪽"
+    }
+  ],
+  "comparisons": [],
+  "limitations": [
+    "P01–P41의 41선석/43구간 표를 9묶음으로 표시합니다. P25·P27의 분할 구간을 한 수심 면으로 합치지 않습니다.",
+    "현재 OSM 산업부지는 일부이며 남쪽으로 길게 이어지는 터미널 전체를 검증한 형상이 아닙니다.",
+    "선석별 XY·해저지형·조위·Chart Datum과 표시 수면/지표의 오프셋이 없습니다.",
+    "최신 SPI(2026-10-09)는 SNM10B/2026 반영이라고 공시하며 그 이후 정정 완료는 확인하지 않았습니다.",
+    "P23 높이 및 pilotage/SPI 수심의 출처 차이 5건을 보존했습니다. 상충값은 자동 채우지 않습니다.",
+    "건물 높이·수심 면·UKC/안전 입항 계산에 공식 참고표를 적용하지 않습니다."
+  ],
+  "conflicts": [
+    {
+      "id": "P23-deck",
+      "label": "P23 안벽 높이",
+      "claims": [
+        "최신 SPI2026 인쇄91쪽: 미기재(-).",
+        "SNM2/2025 NM18 인쇄7쪽: +5.0m Chart Datum. 최신 누락을 이 값으로 채우지 않음."
+      ],
+      "sourceIds": [
+        "mpa-spi-2026-10-09",
+        "mpa-snm-2025-02-nm18"
+      ]
+    },
+    {
+      "id": "P16-approach",
+      "label": "P16 접근수심",
+      "claims": [
+        "SPI2026 인쇄91쪽: 16.0m CD.",
+        "2025-05-22 pilotage1쪽: 16.5m. 기준면·조사일 미기재; high spot16.3m 별도."
+      ],
+      "sourceIds": [
+        "mpa-spi-2026-10-09",
+        "mpa-ppt-pilotage-2025-05-22"
+      ]
+    },
+    {
+      "id": "P17-P22-approach",
+      "label": "P17–P22 접근수심",
+      "claims": [
+        "SPI2026: 16.3m CD.",
+        "pilotage1쪽: 16.9m, 기준면·조사일 미기재. P22는 West Keppel 접근 범위 설명 포함."
+      ],
+      "sourceIds": [
+        "mpa-spi-2026-10-09",
+        "mpa-ppt-pilotage-2025-05-22"
+      ]
+    },
+    {
+      "id": "P23-alongside",
+      "label": "P23 접안면 수심",
+      "claims": [
+        "SPI2026: 15.9m CD, 조사연도2024.",
+        "pilotage1쪽: 16.0m, 기준면·조사일 미기재."
+      ],
+      "sourceIds": [
+        "mpa-spi-2026-10-09",
+        "mpa-ppt-pilotage-2025-05-22"
+      ]
+    },
+    {
+      "id": "P25-approach-segments",
+      "label": "P25 접근수심·구간",
+      "claims": [
+        "SPI2026: 길이160m 구간16.0m, 200m 구간15.9m CD.",
+        "pilotage1쪽: 16.0m 한 값. 구간 표기가 다르고 pilotage 기준면이 미기재여서 단일값으로 합치지 않음."
+      ],
+      "sourceIds": [
+        "mpa-spi-2026-10-09",
+        "mpa-ppt-pilotage-2025-05-22"
+      ]
+    }
+  ]
+}

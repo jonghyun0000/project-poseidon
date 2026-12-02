@@ -1,0 +1,1 @@
+import{hydroEnvironmentStudy}from'./core/hydro-environment-study';self.onmessage=event=>{const{id,input}=event.data??{};try{self.postMessage({id,result:hydroEnvironmentStudy(input)});}catch(e){self.postMessage({id,error:(e as Error).message});}};

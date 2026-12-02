@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "poseidon-route-candidates/1",
+  "computedAt": "2026-10-15T07:04:18.679917+00:00",
+  "baselineRouteId": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+  "networkSha256": "e50a60b2bfa866fdcbcf732977daa74b7c0461bed7f69e838af5458d1df6003a",
+  "sourceCommit": "88a2e568a8e0144d1f5a81c3931a7bc2bcce6901",
+  "inputs": [
+    {
+      "sourcePath": "data/static/routing/network.json",
+      "file": "network.json",
+      "bytes": 8925362,
+      "sha256": "e50a60b2bfa866fdcbcf732977daa74b7c0461bed7f69e838af5458d1df6003a"
+    },
+    {
+      "sourcePath": "data/static/routing/manifest.json",
+      "file": "manifest.json",
+      "bytes": 4130,
+      "sha256": "869f4d378e856e51ed08082bec265fff0cd1178551aa5ce712295fe860d87ad3"
+    },
+    {
+      "sourcePath": "data/static/routing/marnet_plus_5km.gpkg",
+      "file": "marnet_plus_5km.gpkg",
+      "bytes": 6963200,
+      "sha256": "75ca6cc130b3748f568196a9caf62889e9f096ec358f65223b4095ac070be0e7"
+    },
+    {
+      "sourcePath": "data/static/routing/build_network.py",
+      "file": "build_network.py",
+      "bytes": 8891,
+      "sha256": "59db6298f2b080dbbf06b73de1cd88c91603eeca558b20290b35ab1c81ba15ef"
+    },
+    {
+      "sourcePath": "data/static/routing/LICENSE-EUPL-1.2.txt",
+      "file": "LICENSE-EUPL-1.2.txt",
+      "bytes": 14147,
+      "sha256": "b2a251cd9bfe08db1891f4f5d771d36e3d4fbd7d4df66df8ece67371b0ffd51f"
+    },
+    {
+      "sourcePath": "data/static/routing/README-upstream.md",
+      "file": "README-upstream.md",
+      "bytes": 6388,
+      "sha256": "29a2e6d729d0b5d2b84cf8830918cb685c5f1dd40ab2b4750efb4324838563ae"
+    },
+    {
+      "sourcePath": "data/static/routing/screen-e50a60b2bfa866fd-694f4e568aeb0077-route-land-geodesic-2nm-v1.npz",
+      "file": "screen-e50a60b2bfa866fd-694f4e568aeb0077-route-land-geodesic-2nm-v1.npz",
+      "bytes": 556561,
+      "sha256": "b3502ab2b79c2fe5d1526bde1b9d9180fddc7e77f923c312acd805244ef7d690"
+    },
+    {
+      "sourcePath": "data/static/routing/screen-e50a60b2bfa866fd-694f4e568aeb0077-route-land-geodesic-2nm-v1.sha256",
+      "file": "screen-e50a60b2bfa866fd-694f4e568aeb0077-route-land-geodesic-2nm-v1.sha256",
+      "bytes": 64,
+      "sha256": "7f1d4357d80a457aaef26c2c9981d1c0a9b3ed1d2e98fda479e3bfb78d56e21c"
+    },
+    {
+      "sourcePath": "data/static/natural-earth-10m/ne_10m_land.shp",
+      "file": "ne_10m_land.shp",
+      "bytes": 7166824,
+      "sha256": "4cad3a49bc75c1a4c2f3d7efae04f2f8e63151c96764b2658effabf524331fa6"
+    },
+    {
+      "sourcePath": "data/static/natural-earth-10m/ne_10m_land.shx",
+      "file": "ne_10m_land.shx",
+      "bytes": 188,
+      "sha256": "f3b02a190c3020eeafd0f48de982619826b57ecd853cbc68e4fc049652891a04"
+    },
+    {
+      "sourcePath": "data/static/natural-earth-10m/ne_10m_land.dbf",
+      "file": "ne_10m_land.dbf",
+      "bytes": 350,
+      "sha256": "e422520372e65c6fb8220888580e5331d04699bcd71c27e53ad42e241a531cbd"
+    },
+    {
+      "sourcePath": "data/static/natural-earth-10m/ne_10m_land.prj",
+      "file": "ne_10m_land.prj",
+      "bytes": 145,
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    {
+      "sourcePath": "data/static/natural-earth-10m/source.json",
+      "file": "source.json",
+      "bytes": 273,
+      "sha256": "0db88660454d965229c7e5afe5297ea635e12154c7438c636854c982ea919832"
+    }
+  ],
+  "calculatorSha256": "da3797c610f43d244fbdf3028a648d4475752e9aa914e95548c07503404c4584",
+  "policy": {
+    "exclusionBbox": [
+      118,
+      22,
+      122,
+      26
+    ],
+    "closedBoundary": true,
+    "maxGeodesicSpacingNm": 2,
+    "mandatoryBlocked": [
+      "corinth",
+      "kiel",
+      "northeast",
+      "northwest",
+      "panama",
+      "suez"
+    ],
+    "sameAttachmentNodes": [
+      35356,
+      34900
+    ]
+  },
+  "excludedEdgeIds": [
+    2733,
+    6038,
+    9681,
+    10609,
+    13525,
+    15734,
+    15743,
+    17688,
+    18068,
+    18915,
+    21259,
+    21270,
+    21964,
+    24103,
+    25523,
+    26264,
+    26398,
+    26754,
+    27410,
+    27720,
+    29161,
+    30468,
+    40635,
+    41737,
+    43012,
+    45536,
+    47197,
+    48065,
+    52353,
+    52547,
+    56367,
+    56374,
+    68040
+  ],
+  "globalEligibleDensifiedPoints": 956344,
+  "screening": [
+    {
+      "id": "baseline",
+      "distanceNm": 2580.564343645394,
+      "densePoints": 1335,
+      "landIntersections": 0,
+      "exclusionIntersects": true
+    },
+    {
+      "id": "avoid-taiwan-strait",
+      "distanceNm": 2936.4765514831515,
+      "densePoints": 1516,
+      "landIntersections": 0,
+      "exclusionIntersects": false
+    }
+  ],
+  "candidates": [
+    {
+      "id": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+      "file": "route.json",
+      "label": "기본 거리 후보",
+      "exclusionBbox": null
+    },
+    {
+      "id": "028c8d6c2a412894a441eae5d203fb7a4e3c71c25154e75cd53a44fe8f343b3e",
+      "file": "route-taiwan-exclusion.json",
+      "label": "대만 해협 구간 제외 가정",
+      "exclusionBbox": [
+        118,
+        22,
+        122,
+        26
+      ]
+    }
+  ],
+  "limitations": [
+    "dated_network_not_navigation",
+    "map_scale_land_screen_only",
+    "no_depth_tss_current_closures",
+    "port_gaps_excluded",
+    "no_weather_or_fuel_optimization"
+  ]
+}

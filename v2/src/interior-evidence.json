@@ -1,0 +1,324 @@
+[
+  {
+    "id": "berlin",
+    "name": "Berlin Express",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "홍보 제원·사진 열람 · 좌표 정합 내부 GA 미확보",
+    "facts": [
+      "공식 브로슈어는 길이 399m·폭 61m, 주기관 11기통을 기재한다.",
+      "Deck A와 선교 사이 135계단을 설명한다. 선교 높이의 기준면은 확정하지 않았다.",
+      "선주 연차보고서의 선교 사진에 낮게 기울어진 터치식 항로 계획 화면이 보인다."
+    ],
+    "modelComparison": [
+      "모델은 +3.6m 선교로 오르는 18단 계단과 6기통 일반 기관을 사용한다.",
+      "실제 전체 동선·엔진 배치 재현이 아니며 범위/기준면 차이를 오차율로 계산하지 않는다.",
+      "모델의 전면 레이더형 화면, 창 배열과 콘솔별 좌석의 배치는 콘셉트다. 공개 선교 사진에서는 창 배열과 좌석 수를 확정할 수 없다."
+    ],
+    "missing": [
+      "치수 있는 내부 GA·층별 기준면",
+      "선교/생활실/기관실 배치의 모델 좌표 등록"
+    ],
+    "sources": [
+      {
+        "title": "Hapag-Lloyd · 공식 브로슈어 8–9쪽",
+        "url": "https://www.hapag-lloyd.com/content/dam/website/downloads/pdf/23291_Broschuere%2BPressekit_HamburgExpress_Class_e_final.pdf",
+        "publisher": "Hapag-Lloyd",
+        "kind": "개별선 홍보 제원",
+        "reviewedOn": "2026-10-25",
+        "edition": "PDF 생성 메타데이터 2023-09-22 · 발행일 미상",
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      },
+      {
+        "title": "Hapag-Lloyd · 2023 연차보고서 17쪽",
+        "url": "https://static-cf.hapag-lloyd.com/content/dam/website/downloads/ir/HLAG_FY_2023_EN.pdf#page=19",
+        "publisher": "Hapag-Lloyd",
+        "kind": "개별선 선교 사진",
+        "reviewedOn": "2026-11-14",
+        "edition": "2023 Annual Report · 2024년 3월 발행",
+        "scope": "항로 계획 화면의 존재·외관 비교. 콘솔 좌표·창 배열·좌석 수는 미확정"
+      }
+    ]
+  },
+  {
+    "id": "seat",
+    "name": "SEATRIUMPH",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "선대 제원 열람 · 내부 GA 미확보",
+    "facts": [
+      "관리사 선대 표는 SEATRIUMPH와 IMO 9783722, LOA/BEAM 333/60m를 연결한다."
+    ],
+    "modelComparison": [
+      "화물 배관·선교·생활실·기관실은 보행용 콘셉트다. 제원표는 내부 배관 좌표를 제공하지 않는다."
+    ],
+    "missing": [
+      "층별 GA와 배관/기관 장비 배치"
+    ],
+    "sources": [
+      {
+        "title": "Thenamaris · 공식 선박/제품 자료",
+        "url": "https://www.thenamaris.com/fleets/thenamaris-fleet/tankers/",
+        "publisher": "Thenamaris",
+        "kind": "개별 선박",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "mayeda",
+    "name": "Al Mayeda",
+    "identity": "개별 선박 · 터미널 방문 기록",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "접안 이력 열람 · 내부 GA 미확보",
+    "facts": [
+      "Elengy는 2020-10-05 Al Mayeda의 Q-Max 첫 방문을 기록한다."
+    ],
+    "modelComparison": [
+      "터미널 방문 자료를 선주 내부 배치도로 해석하지 않는다. LNG 관제·장비 점검실은 자체 설계다."
+    ],
+    "missing": [
+      "개별선 내부 GA·화물/기관 구획 배치"
+    ],
+    "sources": [
+      {
+        "title": "Elengy · 공식 선박/제품 자료",
+        "url": "https://www.elengy.com/en/about-us/our-history",
+        "publisher": "Elengy",
+        "kind": "개별 선박 · 터미널 방문 기록",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "aurora",
+    "name": "Höegh Aurora",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "선사 보도자료 열람 · 내부 GA 미확보",
+    "facts": [
+      "선사의 2024-08-06 명명 보도자료는 차량 갑판 14개를 설명한다."
+    ],
+    "modelComparison": [
+      "모델은 차량 공간 샘플 1개를 포함한다. 실제 14개 갑판의 재현이나 램프 배치 정합이 아니다."
+    ],
+    "missing": [
+      "층별 차량 갑판/램프·거주구·기관실 GA"
+    ],
+    "sources": [
+      {
+        "title": "Höegh Autoliners / NTB · 공식 선박/제품 자료",
+        "url": "https://kommunikasjon.ntb.no/pressemelding/18191346/verdens-storste-og-mest-miljovennlige-biltransportskip-dopt?lang=no&publisherId=17848888",
+        "publisher": "Höegh Autoliners / NTB",
+        "kind": "개별 선박",
+        "reviewedOn": "2026-10-25",
+        "edition": "2024-08-06 보도자료",
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "stena",
+    "name": "Stena Hollandica",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "공식 선박 페이지 확인 · 내부 GA 미확보",
+    "facts": [
+      "Stena Line Freight의 개별 선박 페이지에서 명칭을 확인했다."
+    ],
+    "modelComparison": [
+      "기존 Freight Facts 2021은 과거 제원 참고 자료다. 모델 여객 라운지/생활실은 실제 실내 디자인 재현이 아니다."
+    ],
+    "missing": [
+      "현행 내부 갑판도와 객실/기관실 배치"
+    ],
+    "sources": [
+      {
+        "title": "Stena Line Freight · 공식 선박/제품 자료",
+        "url": "https://stenalinefreight.com/routes/vessels/stena-hollandica/",
+        "publisher": "Stena Line Freight",
+        "kind": "개별 선박",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "queen",
+    "name": "Queen Mary 2",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "선사 공개 여객도 열람 · 개편 판본/모델 좌표 미정합",
+    "facts": [
+      "선사 페이지는 2027년 3월 30일 전후 출항용 갑판도 링크를 구분한다."
+    ],
+    "modelComparison": [
+      "이번에 열람한 PDF는 2027-03-30 이후 출항용이다. 현재 배치 확정값으로 적용하지 않는다.",
+      "모델의 객실·살롱·독서 공간은 샘플이며 실제 객실 번호/갑판 배치와 연결되지 않았다."
+    ],
+    "missing": [
+      "개편 전후 적용 항차와 모델 정합",
+      "선교/기관실의 실측 GA 및 기준면"
+    ],
+    "sources": [
+      {
+        "title": "Cunard · 공식 선박/제품 자료",
+        "url": "https://www.cunard.com/en-gb/cruise-ships/queen-mary-2",
+        "publisher": "Cunard",
+        "kind": "개별 선박",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      },
+      {
+        "title": "Cunard · 개편 이후 여객용 갑판도",
+        "url": "https://www.cunard.com/dam/inventory-assets/ships/QM/4/CN04000_Brochure_Stateroom_Deck_plan_Aug_2026.pdf",
+        "publisher": "Cunard",
+        "kind": "여객 안내용 갑판도",
+        "reviewedOn": "2026-10-25",
+        "edition": "2027-03-30 이후 출항용 · 파일명 Aug2026",
+        "scope": "객실/여객 공간 안내. 현재 배치·선교/기관실 GA 검증으로 적용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "okeanos",
+    "name": "Okeanos Explorer",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "운영기관 선박 소개 열람 · 내부 GA 미확보",
+    "facts": [
+      "NOAA는 Okeanos Explorer를 해양 탐사 전용 선박으로 설명한다."
+    ],
+    "modelComparison": [
+      "모델 관측/연구 화면은 데모이며 실제 선내 연구실 위치·실시간 관측과 연결되지 않는다."
+    ],
+    "missing": [
+      "선내 연구실·거주구·기관실의 좌표/치수 GA"
+    ],
+    "sources": [
+      {
+        "title": "NOAA Ocean Exploration · 공식 선박/제품 자료",
+        "url": "https://oceanexplorer.noaa.gov/technology/noaa-ship-okeanos-explorer/",
+        "publisher": "NOAA Ocean Exploration",
+        "kind": "개별 선박",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "polarstern",
+    "name": "Polarstern",
+    "identity": "개별 선박 · 기존 Polarstern",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "운영기관 선박 소개 열람 · 내부 GA 미확보",
+    "facts": [
+      "AWI는 1982년 취역한 기존 Polarstern을 극지 연구 선박으로 식별한다."
+    ],
+    "modelComparison": [
+      "신조 후속선과 구분한다. 모델 극지 시료·연구 공간과 장비 수량/좌표는 설계 콘셉트다."
+    ],
+    "missing": [
+      "기존선 개장 판본별 내부 GA·연구실 배치"
+    ],
+    "sources": [
+      {
+        "title": "AWI · 공식 선박/제품 자료",
+        "url": "https://www.awi.de/en/fleet-stations/research-vessel-and-cutter/research-vessel-and-icebreaker-polarstern.html",
+        "publisher": "AWI",
+        "kind": "개별 선박 · 기존 Polarstern",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "spartacus",
+    "name": "Spartacus",
+    "identity": "개별 선박",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "선주 선종·제원 소개 열람 · 내부 GA 미확보",
+    "facts": [
+      "DEME는 Spartacus를 자항 커터흡입 준설선으로 식별한다."
+    ],
+    "modelComparison": [
+      "모델 준설 관제·장비 점검 공간은 정적 예시다. 실제 제어·준설 물리나 실내 배치 검증은 아니다."
+    ],
+    "missing": [
+      "관제·기관실·거주구 내부 GA"
+    ],
+    "sources": [
+      {
+        "title": "DEME · 공식 선박/제품 자료",
+        "url": "https://www.deme-group.com/technologies/spartacus",
+        "publisher": "DEME",
+        "kind": "개별 선박",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "asd",
+    "name": "Damen ASD Tug 2813",
+    "identity": "설계 시리즈 · 개별 건조선 미특정",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "공식 제품 페이지 확인 · 내부 GA 미확보",
+    "facts": [
+      "Damen의 ASD Tug 2813 설계 시리즈 제품 페이지를 확인했다."
+    ],
+    "modelComparison": [
+      "제품 시리즈와 개별 예인선을 구분한다. 모델 소형 거주구·선교·기관실은 자체 설계다."
+    ],
+    "missing": [
+      "건조선 식별·선택 사양과 해당 내부 GA"
+    ],
+    "sources": [
+      {
+        "title": "Damen · 공식 선박/제품 자료",
+        "url": "https://www.damen.com/vessels/tugs/asd-tugs/asd-tug-2813",
+        "publisher": "Damen",
+        "kind": "설계 시리즈 · 개별 건조선 미특정",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  },
+  {
+    "id": "fcs",
+    "name": "Damen FCS 2710",
+    "identity": "설계 시리즈 · 개별 건조선 미특정",
+    "alignment": "모델 좌표 정합 미완료",
+    "drawingStatus": "공식 제품/배치 선택지 열람 · 내부 GA 미확보",
+    "facts": [
+      "Damen은 FCS 2710에 여러 여객 좌석 구성 선택지가 있음을 설명한다."
+    ],
+    "modelComparison": [
+      "모델 좌석·수하물·생활 공간의 배치가 특정 정원/구성의 승인도에 일치한다고 주장하지 않는다."
+    ],
+    "missing": [
+      "개별선 좌석/수하물 구성·내부 GA"
+    ],
+    "sources": [
+      {
+        "title": "Damen · 공식 선박/제품 자료",
+        "url": "https://www.damen.com/vessels/offshore/crew-transfer-vessels/fast-crew-supplier-2710",
+        "publisher": "Damen",
+        "kind": "설계 시리즈 · 개별 건조선 미특정",
+        "reviewedOn": "2026-10-25",
+        "edition": null,
+        "scope": "선종·제원·공개 설명 참고; 현재 내부 모델 좌표 검증에 사용하지 않음"
+      }
+    ]
+  }
+]

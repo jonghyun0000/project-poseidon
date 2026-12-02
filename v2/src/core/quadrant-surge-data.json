@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "poseidon-quadrant-surge-source/1",
+  "source": {"title":"A four-quadrant model for ship maneuvering in forward and backward motions","authors":["Youjun Yang","Ould el Moctar"],"year":2025,"doi":"10.1016/j.apor.2025.104779","url":"https://doi.org/10.1016/j.apor.2025.104779","licence":"CC BY 4.0","licenceUrl":"https://creativecommons.org/licenses/by/4.0/","locations":"Table1/4, Eq1/3/6/7/15, Appendix","adaptation":"Independently written longitudinal reduction only; lateral/yaw/rudder terms and original full-scale trial data not reproduced."},
+  "vessel":{"description":"105 m Rhine inland bulk carrier, single ducted right-handed screw, twin rudders","lengthM":105,"beamM":9.5,"draftM":2.8,"massKg":2478451,"propellerDiameterM":1.683,"scale":"full-scale particulars; not KVLCC2/L7 or a voyage-vessel calibration"},
+  "common":{"resistanceCoefficient":0.000589,"surgeAccelerationDerivativePrime":-0.000123,"advanceRatioLimit":0.7},
+  "quadrants": {
+    "Q1":{"label":"전진 · u>0, n>0","wakeFraction":0.342191,"thrustDeduction":0.020717,"kt":[0.484139,-0.463784,-1.098398,2.026214,0.660826,-3.644103,1.696388]},
+    "Q2":{"label":"후진 중 전진추진 · u<0, n>0","wakeFraction":0.156459,"thrustDeduction":0.020717,"kt":[0.484139,-0.463785,-1.098398,2.026214,0.660826,-3.644103,1.696388]},
+    "Q3":{"label":"후진 · u<0, n<0","wakeFraction":0.156459,"thrustDeduction":0.493504,"kt":[0.350912,-0.233301,-1.194365,-0.016693,3.569630,-0.816630,-3.263287]},
+    "Q4":{"label":"전진 중 역추진 · u>0, n<0","wakeFraction":0.342191,"thrustDeduction":0.020717,"kt":[0.350912,-0.233301,-1.194365,-0.016693,3.569630,-0.816630,-3.263287]}
+  },
+  "limits":{"resistanceFullScaleSpeedMps":[-2.7777777777777777,4.166666666666667],"testWaterDepthToDraftAbout":8,"publishedReversalPhaseErrorAboutPct":52,"physicalValidationAccepted":false,"original12VesselsApplied":false,"fullPlanarModel":false,"shaftReversalTransient":false,"environmentalForces":false}
+}

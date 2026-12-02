@@ -1,0 +1,117 @@
+{
+  "schema_version": "marnet-manifest-1",
+  "network_id": "eurostat-marnet-5km-e50a60b2bfa866fd",
+  "source_name": "Eurostat SeaRoute / MARNET, 5 km generalized network",
+  "source_url": "https://github.com/eurostat/searoute",
+  "source_commit": "88a2e568a8e0144d1f5a81c3931a7bc2bcce6901",
+  "source_commit_date": "2022-01-10T09:56:46Z",
+  "source_commit_url": "https://github.com/eurostat/searoute/commit/88a2e568a8e0144d1f5a81c3931a7bc2bcce6901",
+  "source_gpkg_last_change": "2021-09-08T13:51:23.453Z",
+  "retrieved_on": "2026-09-12",
+  "retrieval_time_precision": "UTC date only; clock time not recorded",
+  "license": "EUPL-1.2",
+  "license_file": "LICENSE-EUPL-1.2.txt",
+  "graph_file": "network.json",
+  "graph_sha256": "e50a60b2bfa866fdcbcf732977daa74b7c0461bed7f69e838af5458d1df6003a",
+  "builder_file": "build_network.py",
+  "builder_sha256": "59db6298f2b080dbbf06b73de1cd88c91603eeca558b20290b35ab1c81ba15ef",
+  "coordinate_reference_system": "EPSG:4326",
+  "edge_direction": "undirected",
+  "geometry_preservation": "Every original LineString vertex is preserved in source order; no simplification or shortcut edges",
+  "wrapped_longitude_vertices": [
+    {
+      "feature_id": 29787,
+      "vertex_index": 1,
+      "original_lon": 180.7535,
+      "normalized_lon": -179.24649999999997
+    },
+    {
+      "feature_id": 29787,
+      "vertex_index": 2,
+      "original_lon": 180.212,
+      "normalized_lon": -179.788
+    }
+  ],
+  "dateline_policy": "Canonicalize exact +180/-180 endpoints at identical latitude; unmatched endpoints are not joined",
+  "native_endpoint_count": 36121,
+  "node_count": 36109,
+  "edge_count": 72478,
+  "vertex_count": 151169,
+  "self_loop_count": 14,
+  "connected_component_count": 1,
+  "component_node_counts": [
+    36109
+  ],
+  "passage_edge_counts": {
+    "babelmandeb": 3,
+    "bering": 1,
+    "corinth": 1,
+    "dover": 19,
+    "gibraltar": 5,
+    "kiel": 1,
+    "magellan": 26,
+    "malacca": 4,
+    "northeast": 17,
+    "northwest": 17,
+    "panama": 3,
+    "suez": 1
+  },
+  "dateline_matched_latitudes": [
+    -60.0,
+    -50.0,
+    -40.0,
+    -30.0,
+    -20.0,
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    62.1,
+    70.0
+  ],
+  "dateline_unmatched_positive_latitudes": [
+    -70.0,
+    -17.8215,
+    -14.492
+  ],
+  "dateline_unmatched_negative_latitudes": [
+    -80.0,
+    -10.0,
+    50.0
+  ],
+  "bounds": {
+    "min_lat": -80.0,
+    "max_lat": 78.2315,
+    "min_lon": -180.0,
+    "max_lon": 180.0
+  },
+  "source_files": [
+    {
+      "file": "marnet_plus_5km.gpkg",
+      "url": "https://raw.githubusercontent.com/eurostat/searoute/88a2e568a8e0144d1f5a81c3931a7bc2bcce6901/modules/core/src/main/resources/marnet/marnet_plus_5km.gpkg",
+      "sha256": "75ca6cc130b3748f568196a9caf62889e9f096ec358f65223b4095ac070be0e7",
+      "bytes": 6963200
+    },
+    {
+      "file": "LICENSE-EUPL-1.2.txt",
+      "url": "https://raw.githubusercontent.com/eurostat/searoute/88a2e568a8e0144d1f5a81c3931a7bc2bcce6901/LICENSE",
+      "sha256": "b2a251cd9bfe08db1891f4f5d771d36e3d4fbd7d4df66df8ece67371b0ffd51f",
+      "bytes": 14147
+    },
+    {
+      "file": "README-upstream.md",
+      "url": "https://raw.githubusercontent.com/eurostat/searoute/88a2e568a8e0144d1f5a81c3931a7bc2bcce6901/README.md",
+      "sha256": "29a2e6d729d0b5d2b84cf8830918cb685c5f1dd40ab2b4750efb4324838563ae",
+      "bytes": 6388
+    }
+  ],
+  "limitations": [
+    "Reference network for maritime transport simulation; not an official nautical chart, maintained fairway, or navigation instruction",
+    "Upstream describes an ORNL Global Shipping Lane Network (2000) base enriched with European coastal AIS lines; source age varies",
+    "5 km is a graph generalization setting, not guaranteed accuracy or coastal clearance",
+    "Graph connectivity does not establish navigability, current canal access, depth, draft, clearance, traffic separation, ice or legal permissions",
+    "Port reference coordinates and nearest graph nodes do not establish verified harbor approach routes",
+    "Upstream Java nearest opposite-dateline zero-cost bridging is deliberately not reproduced for latitude-mismatched nodes"
+  ]
+}

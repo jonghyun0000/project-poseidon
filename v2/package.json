@@ -1,0 +1,25 @@
+{
+  "name": "poseidon-v2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build-manifest.mjs && vite --host 127.0.0.1 --port 5178 --strictPort",
+    "build": "node scripts/build-manifest.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5178 --strictPort",
+    "test": "tsx --test tests/core/*.test.ts tests/*.test.ts"
+  },
+  "dependencies": {
+    "geographiclib-geodesic": "2.2.0",
+    "maplibre-gl": "6.4.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.0",
+    "@types/three": "0.180.0",
+    "playwright-core": "1.64.0",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  }
+}

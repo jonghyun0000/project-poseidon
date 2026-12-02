@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "poseidon-mmg-source/1",
+  "id": "kvlcc2-l7-constant-resistance/1",
+  "source": {
+    "title": "Introduction of MMG standard method for ship maneuvering predictions",
+    "authors": [
+      "H. Yasukawa",
+      "Y. Yoshimura"
+    ],
+    "year": 2015,
+    "doi": "10.1007/s00773-014-0293-y",
+    "url": "https://doi.org/10.1007/s00773-014-0293-y",
+    "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s00773-014-0293-y.pdf",
+    "pdfSha256": "d5835e9abac2047eda3440ba650101f6a5760d88e6cfed9bb3af5ba011086b42",
+    "pdfBytes": 940142,
+    "pages": 16,
+    "locator": "Eqs4,6-11,16,18-25; Tables1-4; section5.1; printed42,47-49 (PDF6,11-13)",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "New TypeScript MMG implementation; constant L3 resistance approximates L7; equilibrium RPM solved; fixed-step RK4 and local event interpolation; plots show computed trajectories, not digitized experimental paths."
+  },
+  "review": {
+    "checkedAt": "2026-10-14",
+    "method": "Publisher PDF and HTML; PDF6 and PDF11-14 complete page pixels inspected; tables/sign branches visually confirmed; original PDF kept only in ignored .local",
+    "referenceKind": "model-scale MMG approximation; not industrial/real-vessel validation"
+  },
+  "conditions": {
+    "lengthM": 7,
+    "beamM": 1.27,
+    "draftM": 0.46,
+    "displacementM3": 3.27,
+    "xGM": 0.25,
+    "propellerDiameterM": 0.216,
+    "rudderSpanM": 0.345,
+    "rudderAreaM2": 0.0539,
+    "initialFullscaleSpeedKn": 15.5,
+    "fullscaleSteeringRateDegS": 1.76,
+    "scaleUsed": 45.714285714285715,
+    "scaleTreatment": "320/7 derived length ratio; printed 45.7 is rounded",
+    "gyrationRadiusOverL": 0.25,
+    "wakeFraction": 0.4,
+    "durationS": 160,
+    "stepS": 0.02
+  },
+  "coefficients": {
+    "table2": {
+      "R0": 0.022
+    },
+    "table3": {
+      "Xvv": -0.04,
+      "Xvr": 0.002,
+      "Xrr": 0.011,
+      "Xvvvv": 0.771,
+      "Yv": -0.315,
+      "Yr": 0.083,
+      "Yvvv": -1.607,
+      "Yvvr": 0.379,
+      "Yvrr": -0.391,
+      "Yrrr": 0.008,
+      "Nv": -0.137,
+      "Nr": -0.049,
+      "Nvvv": -0.03,
+      "Nvvr": -0.294,
+      "Nvrr": 0.055,
+      "Nrrr": -0.013,
+      "mx": 0.022,
+      "my": 0.223,
+      "Jz": 0.011,
+      "tP": 0.22,
+      "tR": 0.387,
+      "aH": 0.312,
+      "xHOverL": -0.464,
+      "C1": 2.0,
+      "C2BetaPositive": 1.6,
+      "C2BetaNegative": 1.1,
+      "gammaBetaNegative": 0.395,
+      "gammaBetaPositive": 0.64,
+      "lROverL": -0.71,
+      "epsilon": 1.09,
+      "kappa": 0.5,
+      "fAlpha": 2.747
+    },
+    "section5_1": {
+      "k0": 0.2931,
+      "k1": -0.2753,
+      "k2": -0.1385
+    }
+  },
+  "assumptions": [
+    "R0=0.022 is L3 captive Table2; L7 Schoenherr/3D resistance extrapolation not reproduced.",
+    "xP/L=-0.5 is a declared propeller-location assumption; not an acquired numerical propeller coordinate in the paper.",
+    "Density divides out of equations; returned forces are per density, not dimensional N.",
+    "Initial positive RPM solves straight force equilibrium at stated U0; held fixed, no fit to turning indices.",
+    "Midship origin, x forward, y starboard, clockwise positive heading; no WGS84 transformation."
+  ],
+  "comparators": {
+    "table4": {
+      "plus35": {
+        "calculation": [
+          3.31,
+          3.36
+        ],
+        "experiment": [
+          3.25,
+          3.34
+        ]
+      },
+      "minus35": {
+        "calculation": [
+          3.26,
+          3.26
+        ],
+        "experiment": [
+          3.11,
+          3.08
+        ]
+      }
+    },
+    "kind": "rounded paper values, not acquired raw experimental tracks or uncertainties"
+  },
+  "capabilities": {
+    "realVesselValidated": false,
+    "stopping": false,
+    "reverse": false,
+    "environmentalForces": false
+  }
+}

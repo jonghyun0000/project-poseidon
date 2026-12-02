@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "poseidon-harbor-references/1",
+  "geometryPackId": "KRPUS-pilot",
+  "port": "busan",
+  "reviewedAt": "2026-10-14",
+  "sources": [
+    {
+      "id": "bpa-map-2026",
+      "title": "BPA 부산항 지도·시설표",
+      "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000033&dataSid=36501&menuCd=DOM_000000105003004000",
+      "edition": "2026-06 기준 / 2026-07-01 게시",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "bpa-north-total-2025",
+      "title": "BPA 북항 시설 총괄",
+      "url": "https://www.busanpa.com/index.bpa?menuCd=DOM_000000103001003002",
+      "edition": "2025-01-01 기준",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    },
+    {
+      "id": "bpa-gamman-page",
+      "title": "BPA 감만 소개",
+      "url": "https://www.busanpa.com/index.bpa?menuCd=DOM_000000103001003004",
+      "edition": "페이지 기준일 미기재 · 2026-10-14 조회",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "Factual reference metadata and links only; official PDF/map originals are not redistributed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "bpa-gamman-full-length",
+      "scopeLabel": "감만 전체 부두",
+      "quantity": "quay-length",
+      "rangeM": {
+        "min": 1400,
+        "max": 1400
+      },
+      "verticalDatum": null,
+      "datumRelation": "not-applicable",
+      "surveyDate": null,
+      "sourceId": "bpa-map-2026",
+      "locator": "PDF3쪽 길이 표기 / PDF5쪽 북항 시설표",
+      "missingReason": null,
+      "geometryFeatureIds": [
+        "osm:way:112563302"
+      ],
+      "association": "terminal-only",
+      "associationReason": "OSM 감만 이름·남변 규모와 공식 전체 부두의 정성 대응. 개별 선석 끝점 매칭 아님."
+    },
+    {
+      "id": "bpa-gamman-full-depth",
+      "scopeLabel": "감만 전체 부두",
+      "quantity": "front-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "verticalDatum": null,
+      "datumRelation": null,
+      "surveyDate": null,
+      "sourceId": "bpa-map-2026",
+      "locator": "PDF5쪽 북항 시설표",
+      "missingReason": null,
+      "geometryFeatureIds": [
+        "osm:way:112563302"
+      ],
+      "association": "terminal-only",
+      "associationReason": "전체 터미널 표의 참고 수심. 전면 수역 위치·조사일·수직 기준면 미기재로 해당 폴리곤 수심/해저면에 적용하지 않음."
+    },
+    {
+      "id": "bpa-sinseondae-length",
+      "scopeLabel": "신선대 전체 부두",
+      "quantity": "quay-length",
+      "rangeM": {
+        "min": 1500,
+        "max": 1500
+      },
+      "verticalDatum": null,
+      "datumRelation": "not-applicable",
+      "surveyDate": null,
+      "sourceId": "bpa-map-2026",
+      "locator": "PDF3쪽 / PDF5쪽 북항 시설표",
+      "missingReason": null,
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "개별 선석 XY·지표/수면 기준면 대응 미확정"
+    },
+    {
+      "id": "bpa-sinseondae-depth",
+      "scopeLabel": "신선대 전체 부두",
+      "quantity": "front-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 16
+      },
+      "verticalDatum": null,
+      "datumRelation": null,
+      "surveyDate": null,
+      "sourceId": "bpa-map-2026",
+      "locator": "PDF5쪽 북항 시설표",
+      "missingReason": null,
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "개별 선석 XY·지표/수면 기준면 대응 미확정"
+    },
+    {
+      "id": "bpa-gamman-3-4-length",
+      "scopeLabel": "감만 3·4B (2025 총괄)",
+      "quantity": "quay-length",
+      "rangeM": {
+        "min": 700,
+        "max": 700
+      },
+      "verticalDatum": null,
+      "datumRelation": "not-applicable",
+      "surveyDate": null,
+      "sourceId": "bpa-north-total-2025",
+      "locator": "부두길이 행 · 2025-01-01 기준",
+      "missingReason": null,
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "개별 선석 XY·지표/수면 기준면 대응 미확정"
+    },
+    {
+      "id": "bpa-gamman-3-4-depth",
+      "scopeLabel": "감만 3·4B (2025 총괄)",
+      "quantity": "front-depth",
+      "rangeM": {
+        "min": 15,
+        "max": 15
+      },
+      "verticalDatum": null,
+      "datumRelation": null,
+      "surveyDate": null,
+      "sourceId": "bpa-north-total-2025",
+      "locator": "전면수심 행 · 2025-01-01 기준",
+      "missingReason": null,
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "개별 선석 XY·지표/수면 기준면 대응 미확정"
+    },
+    {
+      "id": "bpa-gamman-deck-missing",
+      "scopeLabel": "감만 안벽 상단 높이",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "verticalDatum": null,
+      "datumRelation": null,
+      "surveyDate": null,
+      "sourceId": "bpa-map-2026",
+      "locator": "PDF3·5쪽에 높이/수직 기준면 없음",
+      "missingReason": "공식 검토 자료에 안벽 상단 높이·수직 기준면이 기재되지 않음.",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "개별 선석 XY·지표/수면 기준면 대응 미확정"
+    },
+    {
+      "id": "bpa-sinseondae-deck-missing",
+      "scopeLabel": "신선대 안벽 상단 높이",
+      "quantity": "wharf-deck-height",
+      "rangeM": null,
+      "verticalDatum": null,
+      "datumRelation": null,
+      "surveyDate": null,
+      "sourceId": "bpa-map-2026",
+      "locator": "PDF3·5쪽에 높이/수직 기준면 없음",
+      "missingReason": "공식 검토 자료에 안벽 상단 높이·수직 기준면이 기재되지 않음.",
+      "geometryFeatureIds": [],
+      "association": "unmatched",
+      "associationReason": "개별 선석 XY·지표/수면 기준면 대응 미확정"
+    }
+  ],
+  "points": [],
+  "comparisons": [
+    {
+      "id": "gamman-south-edge",
+      "label": "감만 원형 남변과 전체 부두 길이",
+      "featureId": "osm:way:112563302",
+      "method": "source-edge-length",
+      "edgeIndexes": [
+        0,
+        1
+      ],
+      "officialFactId": "bpa-gamman-full-length",
+      "scopeComparable": true,
+      "explanation": "같은 이름의 전체 부두 규모 참고 대조. 공식 안벽 총길이와 OSM 직선 한 변은 정의가 같다고 확인되지 않아 측량오차나 수용 통과로 판정하지 않음."
+    },
+    {
+      "id": "gamman-3-4-scope",
+      "label": "감만 전체 남변과 3·4B의 범위 차이",
+      "featureId": "osm:way:112563302",
+      "method": "source-edge-length",
+      "edgeIndexes": [
+        0,
+        1
+      ],
+      "officialFactId": "bpa-gamman-3-4-length",
+      "scopeComparable": false,
+      "explanation": "2025 총괄700m는 감만3·4B 일부, 원형1393.7m 남변은 전체 규모. 차이를 형상 오차로 계산하지 않음."
+    }
+  ],
+  "limitations": [
+    "부산의 참고 수심은 수직 기준면·조사일·전면 수역 XY가 미기재입니다.",
+    "신선대 전체 안벽/부지와 공식 개별 선석을 현재 일부 팩에 확정 연결하지 못했습니다.",
+    "2026 지도 전체 감만1,400m와 2025 총괄3·4B700m는 범위가 다릅니다.",
+    "안벽 상단 높이·건물 높이·수면/지표 기준면 변환·조위 미확보입니다.",
+    "표시 수면·흘수로 수심을 대체하거나 UKC/안전 입항을 계산하지 않습니다."
+  ]
+}

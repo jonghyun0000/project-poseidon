@@ -1,0 +1,55 @@
+{
+  "file": "coast.geojson",
+  "bytes": 1080621,
+  "sha256": "19ddddf0984282d6a27985d6f0bcc6668d0ab0e6391aaaaeee93ada4a01e6b6e",
+  "exportedAt": "2026-10-14T04:09:59.950350+00:00",
+  "sourceFiles": [
+    {
+      "path": "data/static/natural-earth-10m/source.json",
+      "sha256": "0db88660454d965229c7e5afe5297ea635e12154c7438c636854c982ea919832",
+      "bytes": 273
+    },
+    {
+      "path": "data/static/natural-earth-10m/ne_10m_land.shp",
+      "sha256": "4cad3a49bc75c1a4c2f3d7efae04f2f8e63151c96764b2658effabf524331fa6",
+      "bytes": 7166824
+    },
+    {
+      "path": "data/static/natural-earth-10m/ne_10m_land.shx",
+      "sha256": "f3b02a190c3020eeafd0f48de982619826b57ecd853cbc68e4fc049652891a04",
+      "bytes": 188
+    },
+    {
+      "path": "data/static/natural-earth-10m/ne_10m_land.dbf",
+      "sha256": "e422520372e65c6fb8220888580e5331d04699bcd71c27e53ad42e241a531cbd",
+      "bytes": 350
+    },
+    {
+      "path": "data/static/natural-earth-10m/ne_10m_land.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "bytes": 145
+    }
+  ],
+  "license": "Natural Earth public domain",
+  "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "source": {
+    "source": "Natural Earth 1:10 million land, v5.1.1",
+    "url": "https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip",
+    "sha256_zip": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "scale_note": "1:10 million map scale, not 10 metre resolution"
+  },
+  "sourceVersion": "5.1.1",
+  "sourceScale": "1:10 million",
+  "simplificationDegrees": 0.06,
+  "coordinateDecimals": 4,
+  "preserveTopology": true,
+  "sourceFeaturesRetained": 11,
+  "purpose": "display_only",
+  "excludedUses": [
+    "land screening",
+    "collision detection",
+    "forecast validation",
+    "navigation",
+    "depth or clearance assessment"
+  ]
+}

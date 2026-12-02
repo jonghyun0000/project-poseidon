@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "poseidon-geostrophic-receipt/1",
+  "capturedAt": "2026-10-15T06:38:32.296Z",
+  "source": "NOAA/AOML miamicurrents",
+  "kind": "geostrophic-analysis",
+  "forecast": false,
+  "issuedAt": null,
+  "validStart": "2026-09-30T00:00:00Z",
+  "validEnd": "2026-10-13T00:00:00Z",
+  "routeSha256": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+  "routeId": "83bba3dc194d570a7239004f2e2a2c6871702faab4c18f6fc87c9931231a2a50",
+  "metadata": {
+    "file": "metadata.json",
+    "url": "https://cwcgom.aoml.noaa.gov/erddap/info/miamicurrents/index.json",
+    "sha256": "429e62e40863ea48b56e655debb6268dceebf0bd8b12152eb145ef97cb65a45f",
+    "receivedAt": null,
+    "receiptNote": "Metadata retrieved before capture script during source selection; precise receipt time was not recorded. This is not publication time."
+  },
+  "points": [
+    {
+      "index": 0,
+      "requested": {
+        "lat": 35.09175,
+        "lon": 129.037
+      },
+      "file": "point-0.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(35.09175)%5D%5B(129.037)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(35.09175)%5D%5B(129.037)%5D",
+      "receivedAt": "2026-10-15T06:38:27.203Z",
+      "sha256": "d34e5bf0a36587b800ddff82e02e1f03cd52db8605c13ca796b75f28d8c0cd5e",
+      "bytes": 1060,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:26 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:26 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 6,
+      "requested": {
+        "lat": 32.442,
+        "lon": 124.751
+      },
+      "file": "point-1.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(32.442)%5D%5B(124.751)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(32.442)%5D%5B(124.751)%5D",
+      "receivedAt": "2026-10-15T06:38:27.886Z",
+      "sha256": "94cdd65239e3f58b2d04e39947559c833e58c011d76380654a757e2b52e146ae",
+      "bytes": 1116,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:27 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:27 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 11,
+      "requested": {
+        "lat": 29.8435,
+        "lon": 123.09075
+      },
+      "file": "point-2.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(29.8435)%5D%5B(123.09075)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(29.8435)%5D%5B(123.09075)%5D",
+      "receivedAt": "2026-10-15T06:38:28.626Z",
+      "sha256": "506960819b6074346a6c1b04ddc7ce76bc36cb94dc2ed8b641ed8921b42f89e2",
+      "bytes": 1180,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:28 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:28 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 17,
+      "requested": {
+        "lat": 25.842,
+        "lon": 120.29175
+      },
+      "file": "point-3.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(25.842)%5D%5B(120.29175)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(25.842)%5D%5B(120.29175)%5D",
+      "receivedAt": "2026-10-15T06:38:29.445Z",
+      "sha256": "e5b458b911a8be60bd65d3269424de532f63d77258ba096832cbb547be65f839",
+      "bytes": 1163,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:28 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:28 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 22,
+      "requested": {
+        "lat": 24.27775,
+        "lon": 118.488
+      },
+      "file": "point-4.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(24.27775)%5D%5B(118.488)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(24.27775)%5D%5B(118.488)%5D",
+      "receivedAt": "2026-10-15T06:38:30.122Z",
+      "sha256": "c416ec6d1cbc5b5b45a392a3bd77b537437e648ca895ed01c30497020e0bfd1c",
+      "bytes": 1143,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:29 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:29 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 28,
+      "requested": {
+        "lat": 16.9535,
+        "lon": 112.047
+      },
+      "file": "point-5.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(16.9535)%5D%5B(112.047)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(16.9535)%5D%5B(112.047)%5D",
+      "receivedAt": "2026-10-15T06:38:31.018Z",
+      "sha256": "50781c65931ca694caae3c8dd503de97e29b60b7f9956277fca30b998cf28451",
+      "bytes": 1186,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:30 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:30 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 33,
+      "requested": {
+        "lat": 5.7275,
+        "lon": 106.46875
+      },
+      "file": "point-6.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(5.7275)%5D%5B(106.46875)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(5.7275)%5D%5B(106.46875)%5D",
+      "receivedAt": "2026-10-15T06:38:31.633Z",
+      "sha256": "ed303e1421afebb043766c73a783ea216d63db50feb65787a2661653d54c3106",
+      "bytes": 1142,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:31 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:31 GMT",
+        "etag": null
+      }
+    },
+    {
+      "index": 39,
+      "requested": {
+        "lat": 1.26225,
+        "lon": 103.85325
+      },
+      "file": "point-7.json",
+      "url": "https://cwcgom.aoml.noaa.gov/erddap/griddap/miamicurrents.json?u_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(1.26225)%5D%5B(103.85325)%5D,v_current%5B(2026-09-30T00:00:00Z):1:(2026-10-13T00:00:00Z)%5D%5B(1.26225)%5D%5B(103.85325)%5D",
+      "receivedAt": "2026-10-15T06:38:32.290Z",
+      "sha256": "93783205a659f5867b782f3c771117eb70b679f70ff5e41c188fdb9c3b9c1439",
+      "bytes": 1120,
+      "http": {
+        "status": 200,
+        "date": "Thu, 15 Oct 2026 06:38:31 GMT",
+        "lastModified": "Thu, 15 Oct 2026 06:38:31 GMT",
+        "etag": null
+      }
+    }
+  ]
+}

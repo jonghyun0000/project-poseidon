@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "poseidon-environment-loads-source/1",
+  "primary": [
+    {
+      "title": "Fossen Marine Craft Model \u2013 relative motion",
+      "url": "https://www.fossen.biz/html/marineCraftModel.html",
+      "rawSha256": "dfb340c3fa95e8367c8ae7b6176459b9974de55fbec72f67fe2b14f14cc66405"
+    },
+    {
+      "title": "NASA Glenn Drag Equation",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/",
+      "rawSha256": "ac355019c292680af46f387f1789fde6de7571d45b9d20b3d1615bf4ad0c9900"
+    }
+  ],
+  "adaptation": {
+    "current": "Uniform steady irrotational NED current. Integrate water-relative3DOF and advect position; no added current drag.",
+    "wind": "Author scenario: independent axial quadratic drag at body center of pressure yCP=0, including rigid yaw-point velocity. Not calibrated all-angle ship aerodynamics.",
+    "windDirection": "meteorological from; north0,east90 degrees",
+    "currentDirection": "towards; north0,east90 degrees",
+    "energyFrame": "Water-relative inertia energy and total-force work on nu_r. Ground wind power separate.",
+    "parametersAreUserScenario": true,
+    "forecastAutomaticallyApplied": false,
+    "calibratedFor105m": false,
+    "calibratedFor12Vessels": false,
+    "physicalValidationAccepted": false
+  },
+  "sourceAvailability": {
+    "currentGeostrophicAnalysis": "2026-09-30\u20132026-10-13 UTC; geostrophic only, not total/tidal current",
+    "weatherPreservedCycle": "20261014T00",
+    "sameTimeCollocatedWindAndTotalCurrentAvailable": false,
+    "missingReplacedByZero": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "poseidon-actuator-source/1",
+  "primary": {
+    "name": "MSS container.m",
+    "authors": [
+      "Trygve Lauvdal",
+      "Thor I. Fossen (MSS)"
+    ],
+    "commit": "99fdf4dbdfe0b3f124e26a689c6aabe0beb5654f",
+    "url": "https://raw.githubusercontent.com/cybergalactic/MSS/99fdf4dbdfe0b3f124e26a689c6aabe0beb5654f/CRAFT/SHIP/models/container.m",
+    "sha256": "c2de8f29268ae239b9856c27ee8da6901329e449e809d81c9763047f843d3df7",
+    "licence": "MIT",
+    "licenceSha256": "922bb433450a9e39368009c29db7b07857520b8e3aad20797f5dc082df6dcce1",
+    "vesselLengthM": 175,
+    "rudderTauS": 1,
+    "rudderRateDegS": 5,
+    "rudderDemandLimitDeg": 10,
+    "shaftDemandLimitRpm": 160,
+    "actualRpmMustBePositive": true,
+    "shaftTimeConstant": "5.65/n_rps for n_rps>0.3, else18.83s"
+  },
+  "adaptation": {
+    "equation": "dx/dt = sign(demand-x)*min(abs(demand-x)/tau,rate)",
+    "implementation": "Independently derived analytic constant-demand solution with explicit user tau/rate; not MSS variable-tau shaft model or vessel-force code port.",
+    "parametersCalibratedFor105m": false,
+    "parametersCalibratedFor12Vessels": false,
+    "reverseValidatedByMss": false,
+    "shaftYawLaw": "N0=Nref_at_210rpm*rpm*abs(rpm)/(210*210); user SI scenario, published KN unused.",
+    "physicalValidationAccepted": false
+  }
+}

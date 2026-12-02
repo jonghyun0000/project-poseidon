@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "poseidon-harbor-registration/1",
+  "geometryPackId": "poseidon-pasir-panjang-5414613750e3",
+  "port": "singapore",
+  "reviewedAt": "2026-10-14",
+  "sources": [
+    {
+      "id": "spi2026",
+      "title": "Singapore Port Information 2026, updated 09 Oct 2026",
+      "url": "https://file.go.gov.sg/spi2026oct09.pdf",
+      "edition": "Singapore Port Information 2026, updated 09 Oct 2026",
+      "checkedAt": "2026-10-14",
+      "sha256": "a369aa43e583524fd2499e441b12307c243bef7b7f70875a75646cf1413b9869",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "pilotage2025",
+      "title": "Pasir Panjang Terminal pilotage guidelines",
+      "url": "https://www.mpa.gov.sg/api/media/1f2b1752-0971-407f-acd9-7e8eb6b68198",
+      "edition": "Pasir Panjang Terminal pilotage guidelines",
+      "checkedAt": "2026-10-14",
+      "sha256": "8528f34b6b0f3d3d9dbb75df8add989b40ae69f35d926b9c13b7ad8b970cbb6f",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "snm10b2026",
+      "title": "SNM10B/2026, NM64–65",
+      "url": "https://www.mpa.gov.sg/api/media/b50b2c81-7cb1-42ba-b36e-f46922013431/NTMOctB26.pdf",
+      "edition": "SNM10B/2026, NM64–65",
+      "checkedAt": "2026-10-14",
+      "sha256": "88a3854303abb21fdb842555e894eb4f1051e56907c3f08a6cbab33bd5f97fd6",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "snm10a2026",
+      "title": "SNM10A/2026, Tide Tables publication-date corrigendum",
+      "url": "https://www.mpa.gov.sg/api/media/56ec7e23-d664-4dd7-ae89-03bd5df98d14/NTMOctA26.pdf",
+      "edition": "SNM10A/2026, Tide Tables publication-date corrigendum",
+      "checkedAt": "2026-10-14",
+      "sha256": "9d8be26f5141ce1bf9fb2438f5b332b1bcafc07909ea725261a9ed02114fd7d5",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "snm102026",
+      "title": "SNM10/2026, NM58–63",
+      "url": "https://www.mpa.gov.sg/api/media/96144fd9-2da2-4523-b83b-532e218d2216/notmarioct26.pdf",
+      "edition": "SNM10/2026, NM58–63",
+      "checkedAt": "2026-10-14",
+      "sha256": "3481dd36bac6eaa916619fd09a8023097d7f3adb90776a6b379fce96ba51d0b0",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "mpa-hydro-2025-aug",
+      "title": "General Specifications for the Conduct of Hydrographic Surveys, Aug2025",
+      "url": "https://www.mpa.gov.sg/api/media/14228fb2-8ce8-4cb7-ab69-ef2dbf33472a/general-specifications-for-the-conduct-of-hydrographic_2025-revised-aug.pdf",
+      "edition": "General Specifications for the Conduct of Hydrographic Surveys, Aug2025",
+      "checkedAt": "2026-10-14",
+      "sha256": "1d0f3ef1171d402b3a8dc653a3df0006bc5590ff110f8741d97c266405146333",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "spi-current-page",
+      "title": "MPA current SPI edition",
+      "url": "https://www.mpa.gov.sg/who-we-are/newsroom-resources/publications/singapore-port-information",
+      "edition": "MPA current SPI edition",
+      "checkedAt": "2026-10-14",
+      "sha256": "fccff820947e9950ca73cf22e41a8f0351701e9d0f7f9e8734197a3094d58736",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "mpa-enc",
+      "title": "MPA Singapore ENC coverage and acquisition",
+      "url": "https://www.mpa.gov.sg/port-marine-ops/marine-services/charts-tidal-info-atons-and-hydrography/singapore-electronic-navigational-chart",
+      "edition": "MPA Singapore ENC coverage and acquisition",
+      "checkedAt": "2026-10-14",
+      "sha256": "d398366e6d75f32cb6b9ea1c32c13c7b6cf421404e6123221469254082338c11",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "mpa-db-charts",
+      "title": "MPA Dual Badged Charts coverage and acquisition",
+      "url": "https://www.mpa.gov.sg/port-marine-ops/marine-services/charts-tidal-info-atons-and-hydrography/dual-badged-nautical-charts",
+      "edition": "MPA Dual Badged Charts coverage and acquisition",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "mpa-tide",
+      "title": "MPA Singapore Tide Tables",
+      "url": "https://www.mpa.gov.sg/who-we-are/newsroom-resources/publications/singapore-tide-tables",
+      "edition": "MPA Singapore Tide Tables",
+      "checkedAt": "2026-10-14",
+      "sha256": "d2874ada2002b6ec633d7a44942cc42508460ef8aecfc19af03161909d45fbc8",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "sla-svy21",
+      "title": "SLA SVY21 projection and BASE7",
+      "url": "https://app.sla.gov.sg/sirent/About/PlaneCoordinateSystem",
+      "edition": "SLA SVY21 projection and BASE7",
+      "checkedAt": "2026-10-14",
+      "sha256": "d1de24c364b60f6a62c35818b2285d1906b9310f2ea028965e1a1a358db585b7",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "sla-geoid",
+      "title": "SLA SGEOID09 and vertical datum",
+      "url": "https://app.sla.gov.sg/sirent/About/SGEOID09",
+      "edition": "SLA SGEOID09 and vertical datum",
+      "checkedAt": "2026-10-14",
+      "sha256": "c83b9ffa6f72a61c1b18b5f4aa5f25c7234113fa9536df775f36c43e89f21505",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "sla-network",
+      "title": "SLA Survey Reference System",
+      "url": "https://www.sla.gov.sg/regulatory/property-boundaries/survey-reference-system/",
+      "edition": "SLA Survey Reference System",
+      "checkedAt": "2026-10-14",
+      "sha256": null,
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "sla-inlis",
+      "title": "SLA INLIS login and survey-product catalogue",
+      "url": "https://app.sla.gov.sg/inlis/",
+      "edition": "SLA INLIS login and survey-product catalogue",
+      "checkedAt": "2026-10-14",
+      "sha256": "8b9fce510f0167cfe6ecdf274eaca60a9f2870f6880b7da5fc88ee1eaec6964e",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "oceans-public-catalogue",
+      "title": "OCEANS-X API catalogue",
+      "url": "https://oceans-x.mpa.gov.sg/marketplace/apis",
+      "edition": "OCEANS-X API catalogue",
+      "checkedAt": "2026-10-14",
+      "sha256": "30c7e98040bcd5bb4ff300a631fd77dbc78cfd68f323aadd9b19b922c6fe1e73",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    },
+    {
+      "id": "oceans-location-schema",
+      "title": "Location Codes public OpenAPI",
+      "url": "https://oceans-x.mpa.gov.sg/api/am/devportal/v3/apis/5a75a3e5-b875-4fa4-bd4e-ede2b3c87e18/swagger",
+      "edition": "Location Codes public OpenAPI",
+      "checkedAt": "2026-10-14",
+      "sha256": "9828ece56e5ea143dce2651661035cf5899d4472d8da686148db61964f943521",
+      "rights": "사실 메타데이터와 원문 링크. KHOA CSV 공공누리1유형 출처표시. 원 공식 문서/지도 사본 재배포 없음."
+    }
+  ],
+  "controls": [
+    {
+      "id": "ppt-terminal-representative",
+      "label": "MPA Pasir Panjang 대표 위치",
+      "role": "terminal-reference",
+      "lat": 1.2866666666666666,
+      "lon": 103.76833333333333,
+      "horizontalDatum": "WGS84",
+      "resolutionArcSeconds": 6,
+      "surveyedAt": null,
+      "sourceId": "spi2026",
+      "locator": "SPI2026 인쇄91/PDF92쪽",
+      "notes": [
+        "대표점의 OSM 부지 포함만 확인. 선석 중심·안벽 끝점·수직 통제점으로 쓰지 않음.",
+        "Seraya 부표·SVY21 미표석 원점·BASE7 국가 측지점은 현장 선석 통제점이 아니므로 이 지도에 정합점으로 추가하지 않음."
+      ],
+      "elevations": []
+    }
+  ],
+  "datumRelations": [
+    {
+      "id": "ppt-cd-shd",
+      "fromDatum": "MPA Chart Datum (CD)",
+      "toDatum": "Singapore Height Datum (SHD)",
+      "offsetM": null,
+      "scope": "Pasir Panjang 현장 CD↔SHD 연결",
+      "controlIds": [],
+      "sourceId": "mpa-hydro-2025-aug",
+      "locator": "§8/§10.1/§15, SLA 높이 기준 설명",
+      "missingReason": "현행 지역의 CD↔SHD 변환값·측량 기준점·조위 관측소 연결을 확보하지 못함",
+      "notes": [
+        "MPA가 정한 현장 CD·가까운 관측소 실측 조위·측량 기록 필요. CD=LAT/MSL/SHD 가정 금지.",
+        "SLA SGEOID09은 지오이드 관계이며 현장 CD 변환/수로측량 대체가 아님. 역사적 Victoria Dock 상수 미적용."
+      ]
+    }
+  ],
+  "berthAlignment": {
+    "status": "not-established",
+    "scope": "Pasir Panjang P01–P41",
+    "missing": [
+      "공식 선석 중심·안벽 끝점·현행 도형/대응 통제점 미확보",
+      "현장 CD↔SHD 부호·변환값·시점·범위·표석 연결 미확보"
+    ]
+  },
+  "unresolvedPlans": [],
+  "limitations": [
+    "2026 공개 SNM 목록16항목·PMN70제목/소개를 확인했으며 PPT 선석 좌표 보강 없음. 모든 PMN 본문 전수 검토는 아님.",
+    "SG5C4034/4034는 취득 경로를 확인했으나 셀/해도 원문·추출권 미확보. 도곽 범위는 선석 좌표가 아님.",
+    "OCEANS-X 공개93개 카탈로그와 Location Codes schema는 확인했으나 좌표 필드는 없음. API 실데이터/제한된 카탈로그는 조회하지 않음.",
+    "West Coast·Bukom의 최신 수치 좌표·CD↔SHD·PPT 연결은 미확보. 도식에서 좌표를 만들지 않음.",
+    "최신 P23 상단 높이 결측·기존 문서 차이를 유지한다. P01–P06 +5m CD를 건물·현재 수면 위 높이로 쓰지 않음."
+  ]
+}
